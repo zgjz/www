@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Public and private diagram">
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <rect x="80" y="60" width="440" height="240"/>
+    <path d="M80 180h180v120M260 60v240" stroke="#e55432" stroke-width="2"/>
+    <path d="M140 60v120M200 60v120M340 180v120M420 180v120" opacity=".4"/>
+  </g>
+</svg>

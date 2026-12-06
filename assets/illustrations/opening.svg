@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Opening diagram">
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <rect x="100" y="60" width="400" height="240"/>
+    <rect x="230" y="110" width="140" height="190" stroke="#e55432" stroke-width="2"/>
+    <path d="M100 60 230 110M500 60 370 110M100 300l130-50M500 300 370 250" opacity=".35"/>
+  </g>
+</svg>

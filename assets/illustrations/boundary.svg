@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Boundary and threshold diagram">
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <rect x="90" y="60" width="420" height="240"/>
+    <rect x="210" y="110" width="180" height="190" stroke="#e55432" stroke-width="2"/>
+    <path d="M90 60l120 50M510 60 390 110M90 300l120-50M510 300l-120-50" opacity=".4"/>
+  </g>
+  <g fill="#e55432"><circle cx="210" cy="110" r="5"/><circle cx="390" cy="110" r="5"/><circle cx="210" cy="300" r="5"/><circle cx="390" cy="300" r="5"/></g>
+</svg>

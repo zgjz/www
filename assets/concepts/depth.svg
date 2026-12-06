@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 246" role="img" aria-label="Depth and daylight">
+<title>进深与采光 / Depth and daylight</title>
+<g style="color:#171816"><rect x="60" y="70" width="200" height="90" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="60" y="70" width="14" height="90" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="74" y1="78" x2="260" y2="112" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="74" y1="92" x2="260" y2="130" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="96" cy="100" r="4" fill="#e55432"/><circle cx="180" cy="120" r="4" fill="#e55432"/></g>
+<g style="color:#e55432">
+  <rect x="18" y="212" width="26" height="4" rx="2"/>
+</g>
+<text x="54" y="222" font-family="Georgia, Songti SC, serif" font-size="17" fill="#171816">进深与采光</text>
+<text x="18" y="240" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" letter-spacing="0.08em" fill="#73746c">Depth and daylight</text>
+</svg>

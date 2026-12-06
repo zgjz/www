@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Axis diagram">
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <rect x="120" y="70" width="360" height="220"/>
+    <rect x="210" y="120" width="180" height="120"/>
+    <path d="M60 180h480" stroke="#e55432" stroke-width="2" stroke-dasharray="8 8"/>
+    <path d="M300 40v280" opacity=".35"/>
+  </g>
+  <g fill="#e55432"><circle cx="120" cy="180" r="6"/><circle cx="300" cy="180" r="6"/><circle cx="480" cy="180" r="6"/></g>
+</svg>

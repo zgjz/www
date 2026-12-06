@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Inside outside diagram">
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <rect x="100" y="60" width="400" height="240"/>
+    <rect x="180" y="110" width="240" height="150" stroke="#e55432" stroke-width="2"/>
+    <path d="M100 60 180 110M500 60l-80 50M100 300l80-40M500 300l-80-40" opacity=".35"/>
+    <circle cx="300" cy="185" r="38" stroke="#e55432"/>
+  </g>
+</svg>

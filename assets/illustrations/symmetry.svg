@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Symmetry diagram">
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <path d="M300 40v280M80 300V140l100-70 120 70v160M520 300V140l-100-70-120 70v160"/>
+    <path d="M80 140h220M520 140H300" stroke="#e55432" stroke-width="2"/>
+  </g>
+</svg>

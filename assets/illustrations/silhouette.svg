@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Silhouette diagram">
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <path d="M60 300V220h80v80M160 300V130h100v170M280 300V190h70v110M370 300V70h130v230M60 300h440"/>
+    <path d="M160 130l50-55 50 55M370 70l65-45 65 45" stroke="#e55432" stroke-width="2"/>
+  </g>
+</svg>

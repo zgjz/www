@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Section diagram">
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <path d="M80 300V150h120v150M200 300V80h200v220M400 300V190h120v110M80 300h440"/>
+    <path d="M200 80l100-55 100 55M80 150l60-45 60 45M400 190l60-40 60 40" stroke="#e55432" stroke-width="2"/>
+    <path d="M80 330h440M60 300h20M520 300h20" opacity=".4"/>
+  </g>
+</svg>

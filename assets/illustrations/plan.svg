@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Plan diagram">
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <rect x="90" y="50" width="420" height="260"/>
+    <path d="M90 180h150V50M240 180v130M240 180h270M390 50v130M390 180v130"/>
+    <path d="M150 50v70M210 180v130M330 50v130M480 180v130" stroke="#e55432" stroke-width="2"/>
+  </g>
+</svg>

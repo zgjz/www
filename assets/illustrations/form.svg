@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Form diagram">
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <path d="M120 300V120l180-70 180 70v180H120Z"/>
+    <path d="M120 120l180 90 180-90M300 210v90" stroke="#e55432" stroke-width="2"/>
+    <path d="M120 210l180 90 180-90" opacity=".35"/>
+  </g>
+</svg>

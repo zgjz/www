@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 246" role="img" aria-label="Pagoda">
+<title>塔 / Pagoda</title>
+<g style="color:#171816"><rect x="135" y="150" width="50" height="30" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="130" y="122" width="60" height="4" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="138" y="96" width="44" height="26" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="134" y="70" width="52" height="4" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="142" y="48" width="36" height="22" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="160" y1="48" x2="160" y2="30" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="160" cy="28" r="3" fill="#e55432"/></g>
+<g style="color:#e55432">
+  <rect x="18" y="212" width="26" height="4" rx="2"/>
+</g>
+<text x="54" y="222" font-family="Georgia, Songti SC, serif" font-size="17" fill="#171816">塔</text>
+<text x="18" y="240" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" letter-spacing="0.08em" fill="#73746c">Pagoda</text>
+</svg>

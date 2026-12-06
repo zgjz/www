@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 246" role="img" aria-label="Public square">
+<title>广场 / Public square</title>
+<g style="color:#171816"><rect x="60" y="60" width="200" height="120" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="96" y="92" width="128" height="56" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="160" cy="120" r="6" fill="#e55432"/><line x1="60" y1="60" x2="96" y2="92" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="260" y1="60" x2="224" y2="92" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="60" y1="180" x2="96" y2="148" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="260" y1="180" x2="224" y2="148" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g style="color:#e55432">
+  <rect x="18" y="212" width="26" height="4" rx="2"/>
+</g>
+<text x="54" y="222" font-family="Georgia, Songti SC, serif" font-size="17" fill="#171816">广场</text>
+<text x="18" y="240" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" letter-spacing="0.08em" fill="#73746c">Public square</text>
+</svg>

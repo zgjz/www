@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Asymmetry diagram">
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <path d="M70 300V190h120v110M210 300V90h150v210M380 300V150h150v150M70 300h460"/>
+    <path d="M210 90l75-50 75 50M380 150l75-45 75 45" stroke="#e55432" stroke-width="2"/>
+  </g>
+</svg>

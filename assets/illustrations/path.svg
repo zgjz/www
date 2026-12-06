@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Path and sequence diagram">
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <path d="M70 300V60h460v240H70Z"/>
+    <path d="M70 300h120V180h120V120h220"/>
+    <path d="M190 300V240h120V180h120" opacity=".45"/>
+  </g>
+  <path d="M70 300h120V180h120V120h220" fill="none" stroke="#e55432" stroke-width="3" stroke-dasharray="8 8"/>
+  <g fill="#e55432"><circle cx="70" cy="300" r="6"/><circle cx="190" cy="180" r="6"/><circle cx="310" cy="120" r="6"/><circle cx="530" cy="120" r="6"/></g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="City block diagram">
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <path d="M50 310V190h90v120M160 310V110h100v200M280 310V156h84v154M384 310V76h128v234M50 310h462"/>
+    <path d="M190 150h40M190 196h40M190 242h40M414 116h68M414 164h68M414 212h68" opacity=".5"/>
+  </g>
+  <path d="M50 330h500" stroke="#e55432" stroke-width="2"/>
+</svg>

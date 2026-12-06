@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Arch diagram">
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <path d="M120 310V170a180 180 0 0 1 360 0v140"/>
+    <path d="M180 310V174a120 120 0 0 1 240 0v136"/>
+    <path d="M240 310V180a60 60 0 0 1 120 0v130"/>
+    <path d="M80 310h440" stroke="#e55432" stroke-width="2"/>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Roof diagram">
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <path d="M80 210 180 120l60 55 90-100 90 75 100-45v205H80Z"/>
+    <path d="M80 210h440M180 120l-20 90M330 75l-15 135M510 150l-20 60"/>
+    <path d="M120 255h360M160 300h280" opacity=".4"/>
+  </g>
+  <path d="M80 210 180 120l60 55 90-100 90 75 100-45" fill="none" stroke="#e55432" stroke-width="2.5"/>
+</svg>

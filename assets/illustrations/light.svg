@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Light and shadow diagram">
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <path d="M100 300V80h400v220H100Z"/>
+    <path d="M180 80v220M420 80v220M100 190h400"/>
+    <path d="M260 80 100 300M340 80l160 220" opacity=".35"/>
+  </g>
+  <path d="M260 80 100 300H420L340 80Z" fill="#e55432" opacity=".16"/>
+  <circle cx="500" cy="70" r="34" fill="#e55432" opacity=".85"/>
+</svg>

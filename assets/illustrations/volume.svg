@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Volume diagram">
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <path d="m120 260 180-90 180 90-180 90-180-90Z"/>
+    <path d="M120 260V120l180-90 180 90v140M300 170v180M120 120l180 50 180-50" stroke="#e55432" stroke-width="2"/>
+  </g>
+</svg>

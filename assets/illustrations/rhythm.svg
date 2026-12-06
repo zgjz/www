@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Rhythm diagram">
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <path d="M70 300V80h460v220H70Z"/>
+    <path d="M120 80v220M180 80v220M240 80v220M300 80v220M360 80v220M420 80v220M480 80v220"/>
+    <path d="M120 150h360" stroke="#e55432" stroke-width="2" stroke-dasharray="7 7"/>
+  </g>
+</svg>

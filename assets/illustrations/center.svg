@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Centre diagram">
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <rect x="100" y="60" width="400" height="240"/>
+    <circle cx="300" cy="180" r="120"/>
+    <circle cx="300" cy="180" r="60" stroke="#e55432" stroke-width="2"/>
+    <path d="M100 180h400M300 60v240" opacity=".3"/>
+  </g>
+</svg>

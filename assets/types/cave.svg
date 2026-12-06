@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 246" role="img" aria-label="Rock-cut shrine">
+<title>石窟 / Rock-cut shrine</title>
+<g style="color:#171816"><path d="M60 160 L60 108 Q120 44 180 108 L180 160" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="96" y1="160" x2="96" y2="124" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="144" y1="160" x2="144" y2="124" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="112" y="124" width="20" height="36" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="196" y1="90" x2="268" y2="90" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="196" y1="112" x2="258" y2="112" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="196" y1="134" x2="248" y2="134" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g style="color:#e55432">
+  <rect x="18" y="212" width="26" height="4" rx="2"/>
+</g>
+<text x="54" y="222" font-family="Georgia, Songti SC, serif" font-size="17" fill="#171816">石窟</text>
+<text x="18" y="240" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" letter-spacing="0.08em" fill="#73746c">Rock-cut shrine</text>
+</svg>

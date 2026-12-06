@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Layering diagram">
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <path d="m80 280 140-180 140 180H80Z"/>
+    <path d="m140 280 140-180 140 180H140Z" opacity=".55"/>
+    <path d="m200 280 140-180 140 180H200Z" opacity=".3"/>
+    <path d="M80 280h440" stroke="#e55432" stroke-width="2"/>
+  </g>
+</svg>

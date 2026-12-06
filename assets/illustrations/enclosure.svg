@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" role="img" aria-label="Enclosure diagram">
+  <g fill="none" stroke="currentColor" stroke-width="1.5">
+    <path d="M100 300V60h400v240H100Z"/>
+    <path d="M100 60h400M100 300h400M100 60v240M500 60v240" stroke="#e55432" stroke-width="2"/>
+    <path d="M180 300V120h240v180" opacity=".45"/>
+  </g>
+</svg>
