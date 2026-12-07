@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="中国建筑">
+  <title>中国建筑</title>
+  <rect width="512" height="512" fill="#b53f24"/>
+  <g fill="none" stroke="#fffdf8" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M136 218 Q256 196 376 218" stroke-width="40"/>
+    <path d="M256 166 V368" stroke-width="44"/>
+    <path d="M152 248 L248 330 H152" stroke-width="38"/>
+    <path d="M360 248 L264 330 H360" stroke-width="38"/>
+  </g>
+</svg>
