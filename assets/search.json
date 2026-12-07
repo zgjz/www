@@ -1755,21 +1755,6 @@
     "tags": []
   },
   {
-    "id": "brasilia-world-heritage",
-    "type": "building",
-    "title": "巴西利亚",
-    "title_en": "Brasília",
-    "summary": "巴西利亚是巴西的一处城市与公共空间。它通常被概括为“巴西首都”。其主体通常追溯到约1960年。1987年以“Brasilia”列入《世界遗产名录》，官方理由强调标准（i、iv）。街道、广场与公共建筑之间的关系，比单体形式更能说明这座城市如何运作。",
-    "summary_en": "Brasília is a federal capital of Brazil. Its main fabric is usually dated to around 1960. UNESCO inscribed the site in 1987 under criteria (i)(iv); the listing foregrounds the relationship between streets, squares and public buildings.",
-    "tags": [
-      "unesco",
-      "world-heritage",
-      "br",
-      "urban-public",
-      "modernist"
-    ]
-  },
-  {
     "id": "bridgetown",
     "type": "building",
     "title": "布里奇顿",
@@ -3908,21 +3893,6 @@
     "summary": "福建土楼是福建西南部山区的大型夯土聚居建筑。列入世界遗产的46座土楼建于15至20世纪，采用圆形或方形、向内围合的平面，兼有居住与防御功能，体现宗族社会的共同生活与高超营造技艺。",
     "summary_en": "Fujian Tulou are large rammed-earth communal buildings in the mountainous southwest of Fujian. The 46 inscribed houses, built between the 15th and 20th centuries, use inward-facing circular or square plans for collective living and defence, reflecting clan society and sophisticated earthen construction.",
     "tags": []
-  },
-  {
-    "id": "fujian-tulou-sites",
-    "type": "building",
-    "title": "福建土楼",
-    "title_en": "Fujian Tulou sites",
-    "summary": "福建土楼是中国的一处住宅。它通常被概括为“一类民居”。官方简介至少追溯到800年前后。2008年以“Fujian <em>Tulou</em>”列入《世界遗产名录》，官方理由强调标准（iii、iv、v）。防御性城墙与地形结合，构成理解聚落安全与权力的重要线索。",
-    "summary_en": "Fujian Tulou sites is a Chinese rural dwellings and a world heritage site. The official description goes back at least to around 800. UNESCO inscribed the site in 2008 under criteria (iii)(iv)(v); the listing foregrounds fortifications and their relationship with the terrain.",
-    "tags": [
-      "unesco",
-      "world-heritage",
-      "cn",
-      "house",
-      "medieval"
-    ]
   },
   {
     "id": "fujisan-sacred-place-and-source-of-artistic-inspiration",
