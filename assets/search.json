@@ -520,7 +520,7 @@
     "type": "style",
     "title": "古埃及建筑",
     "title_en": "Ancient Egyptian Architecture",
-    "summary": "古埃及建筑以金字塔、岩窟墓与巨型神庙为核心，通过稳定的几何体量、轴线秩序和纵深空间营造庄严感。巨型石构建筑、柱厅、浮雕、铭文和绘画把建筑与王权、祭祀及来世观念紧密结合。",
+    "summary": "古埃及建筑以金字塔、岩窟墓与巨型神庙为核心，通过稳定的几何体量、轴线秩序和纵深空间营造庄严感。吉萨金字塔群、卡纳克神庙的柱厅、浮雕、铭文和绘画把建筑与王权、祭祀及来世观念紧密结合，也对地中海与非洲建筑传统产生长期影响。",
     "summary_en": "Ancient Egyptian architecture is defined by pyramids, rock-cut tombs and monumental temples whose stable geometric masses, axial order and deep spatial sequences create a sense of solemnity. Monumental stone construction, columned halls, reliefs, inscriptions and painting tied buildings closely to kingship, ritual and beliefs about the afterlife.",
     "tags": [
       "pyramid",
@@ -536,7 +536,7 @@
     "type": "style",
     "title": "古希腊建筑",
     "title_en": "Ancient Greek Architecture",
-    "summary": "以神庙和城邦公共建筑为代表，运用古典柱式与环绕柱廊，借广场和露天剧场组织宗教与公民生活，并深刻影响后世西方建筑。",
+    "summary": "古希腊建筑以神庙、柱廊和露天剧场组织城邦的宗教与公共生活，多立克、爱奥尼等柱式建立起比例、节奏和装饰的基本秩序。帕特农神庙与雅典卫城把这一体系推向高峰，其影响经罗马、文艺复兴一直延续到现代建筑。",
     "summary_en": "Best known for temples and civic buildings, ancient Greek architecture uses classical orders and surrounding colonnades. Stoas, agoras and open-air theatres shaped religious and public life and influenced later Western architecture.",
     "tags": []
   },
@@ -545,7 +545,7 @@
     "type": "style",
     "title": "古罗马建筑",
     "title_en": "Ancient Roman Architecture",
-    "summary": "古罗马建筑继承希腊古典柱式，并把拱券、穹顶与混凝土用于神庙、浴场、剧场、竞技场、凯旋门和住宅。论坛、广场与网格街道组织公共生活，建筑成为帝国权力与城市文化的重要表达。",
+    "summary": "古罗马建筑继承希腊古典柱式，并把拱券、穹顶与混凝土用于神庙、浴场、剧场、竞技场、凯旋门和住宅。论坛、广场与网格街道组织公共生活，万神殿、斗兽场和引水渠展示工程与权力的结合，建筑成为帝国城市文化和后世西方建筑的重要基础。",
     "summary_en": "Ancient Roman architecture inherited the Greek classical orders while employing arches, domes and concrete in temples, baths, theatres, amphitheatres, triumphal arches and housing. Forums, public squares and grid-planned streets structured civic life, making architecture a major expression of imperial power and urban culture.",
     "tags": [
       "classical-orders",
@@ -829,7 +829,7 @@
     "type": "institution",
     "title": "英国建筑联盟学院",
     "title_en": "Architectural Association School of Architecture",
-    "summary": "英国建筑联盟学院（AA）于1847年作为以学生为中心的团体成立，现为伦敦贝德福德广场与多塞特胡克公园的独立建筑学校，长期强调对传统建筑教育的挑战和批判性反思。",
+    "summary": "英国建筑联盟学院（AA）于1847年作为以学生为中心的团体成立，现为伦敦贝德福德广场与多塞特胡克公园的独立建筑学校。它长期强调对传统建筑教育的挑战和批判性反思，以单元制、实验性设计和国际师资著称，对现代建筑教育影响深远。",
     "summary_en": "Established as a student-centred collective in 1847, the Architectural Association (AA) is an independent architecture school based in Bedford Square, London, and Hooke Park, Dorset. It has long challenged conventional architectural education and encouraged critical reflection.",
     "tags": []
   },
@@ -1093,7 +1093,7 @@
     "type": "style",
     "title": "阿兹特克建筑",
     "title_en": "Aztec Architecture",
-    "summary": "阿兹特克建筑以特诺奇蒂特兰的岛城与大神庙为代表，宗教祭祀空间居于城市核心，城市组织与湖区环境紧密相连；大神庙遗址见证阿兹特克宗教信仰与公共生活。",
+    "summary": "阿兹特克建筑以特诺奇蒂特兰的岛城与大神庙为代表，宗教祭祀空间居于城市核心，运河、堤道和湖区环境共同组织交通与农业。大神庙的双神庙、阶梯平台与献祭空间见证阿兹特克信仰和公共生活，也记录帝国权力与城市秩序的紧密关系。",
     "summary_en": "Aztec architecture is represented by the island city of Tenochtitlan and its Templo Mayor. Ritual space stood at the city’s core within a settlement closely shaped by its lake environment, while the surviving temple complex testifies to Aztec religious life.",
     "tags": []
   },
@@ -1273,7 +1273,7 @@
     "type": "style",
     "title": "巴洛克建筑",
     "title_en": "Baroque Architecture",
-    "summary": "巴洛克建筑以动感、戏剧性、华丽装饰以及绘画、雕塑与建筑的整体融合为特征。曲线体量、光影和透视强化情感与宗教信息，教堂、宫殿和广场被用来展示教会与君主的权力。",
+    "summary": "巴洛克建筑以动感、戏剧性、华丽装饰以及绘画、雕塑与建筑的整体融合为特征。曲线体量、光影和透视强化情感与宗教信息，教堂、宫殿和广场被用来展示教会与君主的权力；凡尔赛宫、罗马耶稣教堂等把这种视觉策略传播到欧洲及海外。",
     "summary_en": "Baroque architecture is characterized by movement, drama, lavish ornament and the integration of architecture with painting and sculpture. Curving masses, light and perspective intensified emotional and religious messages, while churches, palaces and squares displayed the authority of the Church and absolute rulers.",
     "tags": [
       "drama",
@@ -1382,7 +1382,7 @@
     "type": "institution",
     "title": "包豪斯学校",
     "title_en": "Bauhaus School",
-    "summary": "包豪斯由瓦尔特·格罗皮乌斯于1919年创办，旨在培养新一代设计师和建筑师。学校先后在魏玛、德绍和柏林办学，以预科和工作坊教学为特色，于1933年关闭。",
+    "summary": "包豪斯由瓦尔特·格罗皮乌斯于1919年创办，旨在培养新一代设计师和建筑师。学校先后在魏玛、德绍和柏林办学，以预科、工作坊和跨学科教学为特色，1933年关闭；其把艺术、工艺与工业生产结合的理念，深刻影响现代设计教育和国际主义建筑。",
     "summary_en": "Founded by Walter Gropius in 1919 to train a new generation of designers and architects, the Bauhaus combined a preliminary course with workshop teaching. It operated in Weimar, Dessau and Berlin before closing in 1933.",
     "tags": []
   },
@@ -1467,7 +1467,7 @@
     "type": "place",
     "title": "北京",
     "title_en": "Beijing",
-    "summary": "北京的紫禁城是中国古代宫殿建筑的典范。其中轴、对称布局、外朝内廷的空间秩序与园林，承载着明清两代的宫廷礼仪、文化及建筑等级观念。",
+    "summary": "北京自元明清以来形成以中轴线组织宫城、坛庙、街市与居住区的都城格局。紫禁城居其中枢，外朝内廷、左右对称与园林系统把礼制、权力和日常生活编入城市肌理；今天的中轴线、胡同与四合院仍是理解北京城市记忆的重要线索。",
     "summary_en": "Beijing's Forbidden City is a supreme model of ancient Chinese palace architecture. Its central axis, symmetrical layout, outer and inner courts, and landscaped gardens express Ming and Qing court rituals, culture, and architectural hierarchy.",
     "tags": []
   },
@@ -1485,7 +1485,7 @@
     "type": "building",
     "title": "北京四合院",
     "title_en": "Beijing Siheyuan",
-    "summary": "北京四合院以四周房屋围合中央庭院为基本格局，房屋门窗面向院内，并以廊庑相连。明清时期这一形制逐渐完善为北京特色民居，开阔庭院、影壁与内外院分隔兼顾采光、家庭生活与私密性。",
+    "summary": "北京四合院以四周房屋围合中央庭院为基本格局，房屋门窗面向院内，并以廊庑相连。明清时期这一形制逐渐完善为北京特色民居，开阔庭院、影壁与内外院分隔兼顾采光、家庭生活与私密性；胡同网络则把院落组织成邻里与城市生活的尺度。",
     "summary_en": "The Beijing siheyuan is organized around an open courtyard enclosed by buildings on four sides, with doors and windows facing inward and verandas linking the rooms. Matured during the Ming and Qing dynasties, its courtyards, screen walls and separation of outer and inner quarters balance daylight, domestic life and privacy.",
     "tags": []
   },
@@ -1783,7 +1783,7 @@
     "type": "building",
     "title": "大英博物馆大中庭",
     "title_en": "British Museum Great Court",
-    "summary": "大英博物馆大中庭位于伦敦博物馆中心，由诺曼·福斯特设计，2000年12月开放。改造以玻璃屋顶和弧形钢架覆盖原中央庭院，围绕圆形阅览室形成明亮的公共空间。",
+    "summary": "大英博物馆大中庭位于伦敦博物馆中心，由诺曼·福斯特设计，2000年12月开放。改造以玻璃屋顶和弧形钢架覆盖原中央庭院，围绕圆形阅览室形成明亮的公共空间；它把分散的展厅、入口与服务设施连成整体，也成为博物馆建筑更新与公共性讨论的范例。",
     "summary_en": "The Great Court occupies the centre of the British Museum in London and was designed by Norman Foster. Opened in December 2000, the transformation covers the former central courtyard with a glass roof and curved steel framework, creating a light-filled public space around the circular Reading Room.",
     "tags": []
   },
@@ -1934,7 +1934,7 @@
     "type": "style",
     "title": "拜占庭建筑",
     "title_en": "Byzantine Architecture",
-    "summary": "拜占庭建筑延续罗马传统，以穹顶教堂、集中式与十字方形平面、厚重砖石墙体和华丽马赛克室内著称。空间与装饰强调宗教象征，并对东正教建筑产生深远影响。",
+    "summary": "拜占庭建筑延续罗马传统，以穹顶教堂、集中式与十字方形平面、厚重砖石墙体和华丽马赛克室内著称。圣索菲亚大教堂以中央大穹顶与半穹顶体系把空间推向宏大统一；这种空间与装饰语言强调宗教象征，并深刻影响东正教与奥斯曼建筑。",
     "summary_en": "Byzantine architecture continued Roman traditions and is distinguished by domed churches, centralized and cross-in-square plans, substantial brick and stone walls, and richly decorated mosaic interiors. Space and ornament carried religious meaning, while the tradition strongly influenced Eastern Orthodox architecture.",
     "tags": [
       "dome",
@@ -2437,7 +2437,7 @@
     "type": "style",
     "title": "中国园林",
     "title_en": "Chinese Garden",
-    "summary": "以有限空间缩微自然，将水、石、植物与建筑结合，并借诗画、书法和文人生活寄托审美理想；苏州古典私家园林是其杰出代表。",
+    "summary": "中国园林以有限空间缩微自然，将水、石、植物、建筑与诗画书法结合，借借景、对景和曲折路径制造可游可居的体验。苏州古典私家园林以拙政园、留园等为代表，既寄托文人的隐逸理想，也集中体现了江南工艺与日常生活美学。",
     "summary_en": "Chinese gardens condense nature into limited space, combining water, rocks, plants and buildings with poetry, painting and calligraphy. Suzhou’s classical private gardens exemplify this literati ideal.",
     "tags": []
   },
@@ -2446,7 +2446,7 @@
     "type": "style",
     "title": "中国官式建筑",
     "title_en": "Chinese Official Architecture",
-    "summary": "以明清宫廷建筑为代表，官式传统通过中轴对称、前朝后寝和等级化布局表达礼制与权力；北京故宫是其典型，并影响后世官方建筑。",
+    "summary": "中国官式建筑以明清宫廷建筑为代表，通过中轴对称、前朝后寝、等级化屋顶与斗拱体系表达礼制秩序。北京故宫是其最完整的实例，官式做法还影响到坛庙、陵寝、王府与官方建筑，并在东亚建筑交流中留下深远痕迹。",
     "summary_en": "Represented by Ming–Qing palaces, this official tradition uses axial symmetry, outer-court/inner-court organization and hierarchical layouts to express ritual order and authority. Beijing’s Forbidden City is its canonical example.",
     "tags": []
   },
@@ -2455,7 +2455,7 @@
     "type": "style",
     "title": "中国民居建筑",
     "title_en": "Chinese Vernacular Architecture",
-    "summary": "中国民居建筑体现地方社会与居住环境的结合；本条目以皖南西递、宏村为例，村落街巷、住宅装饰和水系围绕商业与宗族生活组织，素雅色彩和精细山墙雕刻共同塑造地域景观。",
+    "summary": "中国民居建筑体现地方社会与居住环境的结合。皖南西递、宏村以街巷、住宅装饰和水系围绕商业与宗族生活组织，粉墙黛瓦、马头墙和精细木雕共同塑造地域景观；福建土楼、北京四合院等则显示不同气候、家族结构与材料条件下的多样解答。",
     "summary_en": "Chinese vernacular architecture reflects the relationship between local society and the lived environment. Xidi and Hongcun in southern Anhui illustrate how village lanes, domestic decoration and waterways organized commercial and clan life, while restrained colours and carved gables shaped a distinctive landscape.",
     "tags": []
   },
@@ -3225,7 +3225,7 @@
     "type": "style",
     "title": "达罗毗荼建筑",
     "title_en": "Dravidian Architecture",
-    "summary": "达罗毗荼建筑指南印度寺庙传统；本条目以帕拉瓦王朝时期的马哈巴利布勒姆群庙为例，呈现石窟曼达帕、整岩战车庙、结构寺庙与德拉维达式维摩那塔，以及丰富的印度教浮雕装饰。",
+    "summary": "达罗毗荼建筑指南印度寺庙传统；本条目以帕拉瓦王朝时期的马哈巴利布勒姆群庙为例，呈现石窟曼达帕、整岩战车庙、结构寺庙与德拉维达式维摩那塔。连续柱廊、阶梯式塔门和丰富印度教浮雕，把朝圣路线、神话叙事与王权赞助组织进同一建筑群。",
     "summary_en": "Dravidian architecture refers to South Indian temple traditions. This entry uses the Pallava-period monuments at Mahabalipuram to illustrate rock-cut mandapas, monolithic rathas, structural temples and Dravida vimanas enriched with Hindu relief sculpture.",
     "tags": []
   },
@@ -3234,7 +3234,7 @@
     "type": "building",
     "title": "哲蚌寺",
     "title_en": "Drepung Monastery",
-    "summary": "哲蚌寺位于拉萨西侧、根培乌孜山下，1416年创建，是藏传佛教格鲁派的重要寺院。建筑群顺山势层层展开，以措钦大殿、四大学院、甘丹颇章和甲央拉康为主体，呈现高原寺院依山营建的格局。",
+    "summary": "哲蚌寺位于拉萨西侧、根培乌孜山下，1416年创建，是藏传佛教格鲁派的重要寺院。建筑群顺山势层层展开，以措钦大殿、四大学院、甘丹颇章和甲央拉康为主体，呈现高原寺院依山营建的格局。哲蚌寺与甘丹寺、色拉寺并称拉萨三大寺，其庞大的寺院聚落既是宗教教育中心，也是理解西藏山地城市形态的重要案例。",
     "summary_en": "Founded in 1416 west of Lhasa below Mount Genpeiwuzi, Drepung Monastery is a major Gelug Buddhist institution. Its halls, four colleges, Ganden Palace, and Jamyang Lakhang rise successively along the hillside, forming a distinctive Tibetan monastic ensemble shaped by the terrain.",
     "tags": []
   },
@@ -3734,7 +3734,7 @@
     "type": "building",
     "title": "佛光寺东大殿",
     "title_en": "East Hall of Foguang Temple",
-    "summary": "佛光寺东大殿位于山西五台县佛光寺内，现存殿堂重建于唐大中十一年（857年）。这座七间四进、单檐庑殿顶木构殿堂保存唐代彩塑与彩画，是研究唐代木构建筑的重要遗存。",
+    "summary": "佛光寺东大殿位于山西五台县佛光寺内，现存殿堂重建于唐大中十一年（857年）。这座七间四进、单檐庑殿顶木构殿堂保存唐代彩塑与彩画，斗拱宏大、出檐深远；20世纪30年代被中国营造学社调查确认，是研究唐代木构建筑与寺院制度的重要遗存。",
     "summary_en": "The East Hall of Foguang Temple in Wutai County, Shanxi, was rebuilt in 857 during the Tang dynasty. This seven-bay, four-bay-deep timber hall with a single-eaved hip roof preserves Tang-period sculpture and painted decoration, making it an important source for the study of Tang timber architecture.",
     "tags": []
   },
@@ -3752,7 +3752,7 @@
     "type": "building",
     "title": "故宫",
     "title_en": "Forbidden City",
-    "summary": "故宫是明清两代皇宫，1406年始建、1420年建成，位于北京城中心。建筑群以中轴线和左右对称组织外朝与内廷，体现中国古代宫殿的礼制、营造技术与宫廷文化。",
+    "summary": "故宫是明清两代皇宫，1406年始建、1420年建成，位于北京城中心。建筑群以中轴线和左右对称组织外朝与内廷，太和殿、乾清宫与东西六宫通过门、院、廊、台层层限定，体现中国古代宫殿的礼制、营造技术与宫廷文化，1987年列入世界遗产。",
     "summary_en": "The Forbidden City was the imperial palace of the Ming and Qing dynasties. Built between 1406 and 1420 in central Beijing, its axial, symmetrical plan separates the outer court from the inner court and embodies Chinese palatial ritual, construction techniques, and court culture.",
     "tags": []
   },
@@ -3850,7 +3850,7 @@
     "type": "institution",
     "title": "弗兰克·劳埃德·赖特基金会",
     "title_en": "Frank Lloyd Wright Foundation",
-    "summary": "弗兰克·劳埃德·赖特基金会由赖特于1940年创立，致力于保存塔里埃森与塔里埃森西部的建筑、景观和收藏，并通过教育、展览和公共项目延续其建筑思想。",
+    "summary": "弗兰克·劳埃德·赖特基金会由赖特于1940年创立，致力于保存塔里埃森与塔里埃森西部的建筑、景观和收藏，并通过教育、展览与公共项目延续其建筑思想。基金会也管理赖特档案与学徒传统，使“有机建筑”从个人实践转化为可持续研究的公共资源。",
     "summary_en": "Founded by Frank Lloyd Wright in 1940, the Frank Lloyd Wright Foundation preserves the buildings, landscapes and collections of Taliesin and Taliesin West, and advances Wright’s legacy through education, exhibitions and public programmes.",
     "tags": []
   },
@@ -3890,7 +3890,7 @@
     "type": "building",
     "title": "福建土楼",
     "title_en": "Fujian Tulou",
-    "summary": "福建土楼是福建西南部山区的大型夯土聚居建筑。列入世界遗产的46座土楼建于15至20世纪，采用圆形或方形、向内围合的平面，兼有居住与防御功能，体现宗族社会的共同生活与高超营造技艺。",
+    "summary": "福建土楼是福建西南部山区的大型夯土聚居建筑。列入世界遗产的46座土楼建于15至20世纪，采用圆形或方形、向内围合的平面，兼有居住与防御功能，体现宗族社会的共同生活与高超营造技艺。2008年，福建土楼列入世界遗产；圆形与方形土楼以夯土墙、内向庭院和共用廊道组织宗族生活，也回应了山区的防御需求。",
     "summary_en": "Fujian Tulou are large rammed-earth communal buildings in the mountainous southwest of Fujian. The 46 inscribed houses, built between the 15th and 20th centuries, use inward-facing circular or square plans for collective living and defence, reflecting clan society and sophisticated earthen construction.",
     "tags": []
   },
@@ -3983,7 +3983,7 @@
     "type": "institution",
     "title": "高迪艺术、设计与建筑基金会",
     "title_en": "Gaudi Foundation of Art, Design and Architecture",
-    "summary": "高迪艺术、设计与建筑基金会自2013年起以西班牙巴塞罗那为总部，通过教育、研究、展览和设计项目保存并传播安东尼·高迪的艺术与建筑遗产。",
+    "summary": "高迪艺术、设计与建筑基金会自2013年起以巴塞罗那为总部，通过教育、研究、展览与设计项目保存并传播安东尼·高迪的艺术和建筑遗产。基金会连接圣家堂、米拉之家等作品的研究与公共传播，也推动高迪材料工艺和自然主义方法的当代讨论。",
     "summary_en": "Headquartered in Barcelona, Spain, since 2013, the Gaudi Foundation of Art, Design and Architecture preserves and promotes Antoni Gaudí’s artistic and architectural legacy through education, research, exhibitions and design initiatives.",
     "tags": []
   },
@@ -4197,7 +4197,7 @@
     "type": "style",
     "title": "哥特建筑",
     "title_en": "Gothic Architecture",
-    "summary": "12世纪起源于法国北部，以高耸空间、尖拱和大面积彩窗强化向上的动势与光线效果，并传播到欧洲各地，形成丰富的地方变体。",
+    "summary": "哥特建筑12世纪起源于法国北部，以尖拱、肋架券、飞扶壁和大面积彩窗抬高室内、引入光线，营造向上与超越的动势。它随修道院、主教座堂和城市经济发展传播到欧洲各地，形成法国、英国、德国与意大利等丰富的地方变体。",
     "summary_en": "Originating in northern France in the 12th century, Gothic architecture combines soaring interiors, pointed arches and extensive stained glass. It spread across Europe and developed varied regional forms.",
     "tags": []
   },
@@ -4467,7 +4467,7 @@
     "type": "building",
     "title": "圣索菲亚大教堂",
     "title_en": "Hagia Sophia",
-    "summary": "圣索菲亚大教堂位于伊斯坦布尔，现存主体于532—537年在查士丁尼一世主持下建成，以巨大的穹顶和半穹顶体系著称，对拜占庭、东正教及奥斯曼建筑影响深远。",
+    "summary": "圣索菲亚大教堂位于伊斯坦布尔，现存主体于532—537年在查士丁尼一世主持下建成。巨大的中央穹顶经半穹顶过渡到方形平面，形成流动而统一的空间；它先后作为教堂、清真寺和博物馆使用，是拜占庭建筑、东正教传统与奥斯曼改造共同叠压的杰作。",
     "summary_en": "Hagia Sophia is in Istanbul, and its present structure was built under Justinian I between 532 and 537. Its monumental dome and system of semi-domes made it a defining work of Byzantine architecture and a major influence on later Eastern Orthodox and Ottoman buildings.",
     "tags": [
       "religion",
@@ -5072,7 +5072,7 @@
     "type": "building",
     "title": "拙政园",
     "title_en": "Humble Administrator's Garden",
-    "summary": "拙政园位于苏州，1509年始建，是江南古典园林代表。全园以水为中心，分为东、中、西及住宅部分，中部亭榭临水，体现因地制宜、以小见大的造园传统。",
+    "summary": "拙政园位于苏州，1509年始建，是江南古典园林代表。全园以水为中心，分东、中、西及住宅部分，中部亭榭临水、廊桥曲折，借远借、对景和四季植物组织视线；它与留园、网师园等共同展现明清文人园林的成熟境界。",
     "summary_en": "The Humble Administrator's Garden in Suzhou, first built in 1509, is a major work of Jiangnan classical garden design. Water organizes the eastern, central, and western garden areas beside the residential quarter, with pavilions and terraces placed along the central pools.",
     "tags": []
   },
@@ -5153,7 +5153,7 @@
     "type": "style",
     "title": "印加建筑",
     "title_en": "Inca Architecture",
-    "summary": "印加建筑以石砌城市和宗教、行政空间对安第斯地形的整体适应著称；马丘比丘以约两百座建筑、台地和上下分区的规划，将居住、祭祀与农业空间嵌入山脊景观。",
+    "summary": "印加建筑以石砌城市和宗教、行政空间对安第斯地形的整体适应著称。马丘比丘以约两百座建筑、台地和上下分区，把居住、祭祀与农业空间嵌入山脊；精确的石工、梯田与排水系统体现了印加国家组织与山地环境之间的紧密关系。",
     "summary_en": "Inca architecture is known for stone cities and the integration of religious and administrative spaces with Andean topography. At Machu Picchu, roughly two hundred structures, terraces and a division into upper and lower zones place residential, ritual and agricultural spaces within a mountain landscape.",
     "tags": []
   },
@@ -5185,7 +5185,7 @@
     "type": "style",
     "title": "印度河文明建筑",
     "title_en": "Indus Valley Architecture",
-    "summary": "印度河文明建筑以规则化城市布局和砖砌公共建筑见长；摩亨佐达罗的高耸卫城、低城区、公共浴场与粮仓，体现了早期城市规划对居住、祭祀和经济功能的组织。",
+    "summary": "印度河文明建筑以规则化城市布局和砖砌公共建筑见长。摩亨佐达罗的高耸卫城、低城区、公共浴场与粮仓，显示早期城市规划对居住、祭祀、手工业和经济的组织；标准化的砖尺寸、街道走向与排水系统，是理解印度河城市文明的关键。",
     "summary_en": "Indus Valley architecture is distinguished by planned urban layouts and brick public buildings. At Moenjodaro, the raised citadel, lower city, public baths and granary reveal an early urban order organizing residential, ritual and economic activities.",
     "tags": []
   },
@@ -5246,7 +5246,7 @@
     "type": "style",
     "title": "伊斯兰建筑",
     "title_en": "Islamic Architecture",
-    "summary": "伊斯兰建筑以清真寺、宫殿和园林等类型构成多元传统，常以庭院、礼拜殿、宣礼塔、拱券与穹顶组织空间。书法、几何与植物纹样装饰丰富表面，地方传统与跨文化交流塑造了不同地区的风格。",
+    "summary": "伊斯兰建筑以清真寺、宫殿和园林等类型构成多元传统，常以庭院、礼拜殿、宣礼塔、拱券与穹顶组织空间。书法、几何与植物纹样装饰丰富表面，地方传统与跨文化交流塑造了不同地区的风格；从科尔多瓦大清真寺到伊斯法罕皇家广场，形式随气候、材料和权力关系而变化。",
     "summary_en": "Islamic architecture encompasses varied traditions of mosques, palaces and gardens, often organized through courtyards, prayer halls, minarets, arches and domes. Calligraphy, geometric and vegetal ornament enrich surfaces, while local traditions and cross-cultural exchange shaped distinct regional styles.",
     "tags": [
       "mosque",
@@ -5416,7 +5416,7 @@
     "type": "style",
     "title": "日本传统建筑",
     "title_en": "Japanese Traditional Architecture",
-    "summary": "日本传统建筑以木构、瓦或茅草屋顶、榻榻米与可移动隔断为特色，室内外空间常与庭园和茶室相连。书院造与数寄屋造吸收寺院、武士和茶道文化，形成自然、克制而精致的居住空间。",
+    "summary": "日本传统建筑以木构、瓦或茅草屋顶、榻榻米与可移动隔断为特色，室内外空间常与庭园和茶室相连。书院造与数寄屋造吸收寺院、武士和茶道文化，以柱、障子、缘侧和借景组织自然、克制而精致的居住空间，也影响现代日本建筑的空间观念。",
     "summary_en": "Traditional Japanese architecture is characterized by timber construction, tiled or thatched roofs, tatami floors and movable partitions, with interiors often connected to gardens and teahouses. Shoin and sukiya forms absorbed temple, warrior and tea-culture influences to create natural, restrained and refined living spaces.",
     "tags": [
       "timber",
@@ -5647,7 +5647,7 @@
     "type": "building",
     "title": "桂离宫",
     "title_en": "Katsura Imperial Villa",
-    "summary": "桂离宫位于京都，是17世纪为皇室兴建的别墅与庭园。园中池泉、岛屿、步道、石灯笼和四座茶室相互呼应，茶室隐蔽于景物之中，体现日本传统建筑、造园与茶道审美的结合。",
+    "summary": "桂离宫位于京都，是17世纪为皇室兴建的别墅与庭园。园中池泉、岛屿、步道、石灯笼和四座茶室相互呼应，茶室隐蔽于景物之中，借取景、缩景和路径转换营造静谧节奏；它体现日本传统建筑、造园与茶道审美的结合，也是近代建筑家反复研究的对象。",
     "summary_en": "Katsura Imperial Villa is an imperial villa and garden in Kyoto constructed in the seventeenth century. A pond with islands, strolling paths, stone lanterns, and four teahouses form a carefully composed landscape. The teahouses are concealed within the scenery, bringing together Japanese architecture, garden design, and the aesthetic principles of the tea ceremony.",
     "tags": [
       "power",
@@ -5784,7 +5784,7 @@
     "type": "style",
     "title": "高棉建筑",
     "title_en": "Khmer Architecture",
-    "summary": "高棉建筑以吴哥时期的寺庙与都城遗址为代表，将砖石宗教建筑、都城规划和大型水库置于同一景观中；吴哥窟、巴戎寺等体现高棉宗教象征、王权秩序与鲜明的地域风格。",
+    "summary": "高棉建筑以吴哥时期的寺庙与都城遗址为代表，将砖石宗教建筑、都城规划和大型水库置于同一景观中。吴哥窟的连续回廊、中央塔与浮雕，巴戎寺的四面塔和微笑面容，体现高棉宗教象征、王权秩序与鲜明地域风格，也反映对水利和地形的长期经营。",
     "summary_en": "Khmer architecture is exemplified by the temple cities of the Angkor period, where brick and stone religious monuments, urban plans and large reservoirs formed one landscape. Angkor Wat and the Bayon express Khmer religious symbolism, royal order and a distinctive regional character.",
     "tags": []
   },
@@ -5911,7 +5911,7 @@
     "type": "building",
     "title": "孔索文化景观",
     "title_en": "Konso Cultural Landscape",
-    "summary": "孔索文化景观位于埃塞俄比亚南部，2011 年列入世界遗产，由设防村落、干砌石墙与梯田组成。村落以石墙围合，内部按家族与年龄组组织；梯田与石墙共同防止水土流失，支撑高原农业。",
+    "summary": "孔索文化景观位于埃塞俄比亚南部，2011年列入世界遗产，由设防村落、干砌石墙与梯田组成。村落以石墙围合，内部按家族与年龄组组织；梯田与石墙共同防止水土流失，支撑高原农业，也保存了孔索人的口述传统、仪式和社会组织。",
     "summary_en": "The Konso Cultural Landscape in southern Ethiopia, inscribed in 2011, consists of fortified villages with dry-stone walls and terraces. Villages are enclosed by stone walls and organised by family and generation groups; terraces and walls together control erosion and support highland agriculture.",
     "tags": []
   },
@@ -6031,7 +6031,7 @@
     "type": "place",
     "title": "京都",
     "title_en": "Kyoto",
-    "summary": "京都自794年起长期作为日本首都，其城市与建筑深受中国都城规划影响。保存的木构寺院、神社、城堡及庭园跨越多个时代，其中二条城体现武家权力，龙安寺石庭则对世界园林设计产生广泛影响。",
+    "summary": "京都自794年起长期作为日本首都，其城市与建筑深受中国都城规划影响。保存的木构寺院、神社、城堡及庭园跨越多个时代，其中二条城体现武家权力，龙安寺石庭则对世界园林设计产生广泛影响。京都于1994年以“古都京都的文化财”列入世界遗产，寺院、神社与庭园共同呈现日本宗教、美学与城市生活的长期延续。",
     "summary_en": "Kyoto served as Japan's capital from 794 and its urban plan drew on ancient Chinese capital models. Preserved wooden temples, shrines, castles and gardens document successive architectural traditions. Nijo Castle expresses the authority of the samurai clans, while Ryoanji's rock garden has exerted a broad international influence on garden design.",
     "tags": []
   },
@@ -6064,7 +6064,7 @@
     "type": "building",
     "title": "拉卜楞寺",
     "title_en": "Labrang Monastery",
-    "summary": "拉卜楞寺位于甘肃省甘南藏族自治州夏河县，1709年创建，是藏传佛教格鲁派的重要寺院。寺院拥有由多座佛殿组成的大型建筑群，1982年被列为全国重点文物保护单位。",
+    "summary": "拉卜楞寺位于甘肃省甘南藏族自治州夏河县，1709年创建，是藏传佛教格鲁派重要寺院。寺院以多座佛殿、经学院、活佛府邸和僧舍组成大型建筑群，金顶、白墙与密集院落沿山谷展开；1982年列为全国重点文物保护单位，是安多地区宗教与教育中心。",
     "summary_en": "Located in Xiahe County, Gansu, Labrang Monastery was founded in 1709 and became a major Gelug Buddhist institution. Its extensive complex of Buddhist halls was designated a National Key Cultural Relics Protection Unit in 1982.",
     "tags": []
   },
@@ -6217,7 +6217,7 @@
     "type": "institution",
     "title": "勒·柯布西耶基金会",
     "title_en": "Fondation Le Corbusier",
-    "summary": "勒·柯布西耶基金会致力于汇集、保存和传播勒·柯布西耶的作品与文献。基金会于1967年召开筹建会议，1968年获法国公益事业承认，并以巴黎拉罗什宅邸为重要机构所在地。",
+    "summary": "勒·柯布西耶基金会致力于汇集、保存和传播勒·柯布西耶的作品与文献。基金会于1967年召开筹建会议，1968年获法国公益事业承认，并以巴黎拉罗什宅邸为重要机构所在地；它连接建筑档案、作品保护与公共教育，推动对现代主义遗产的持续研究。",
     "summary_en": "The Fondation Le Corbusier gathers, preserves and promotes Le Corbusier’s work and documentary legacy. Its constitutive meeting took place in 1967, it received French public-utility recognition in 1968, and Maison La Roche in Paris is a key institutional base.",
     "tags": []
   },
@@ -6332,7 +6332,7 @@
     "type": "building",
     "title": "丽江古城",
     "title_en": "Lijiang Old Town",
-    "summary": "丽江古城由大研、白沙与束河三部分组成，依山就势并与玉龙雪山来水形成的河渠网络相结合。木构瓦顶民居融合纳西、汉、藏等文化元素，街巷临水、桥梁密布，呈现多民族交流形成的人居环境。",
+    "summary": "丽江古城由大研、白沙与束河三部分组成，依山就势并与玉龙雪山来水形成的河渠网络相结合。木构瓦顶民居融合纳西、汉、藏等文化元素，街巷临水、桥梁密布，呈现多民族交流形成的人居环境。1997年，丽江古城以“保存完好的少数民族古城”列入世界遗产，其水系与街巷仍是理解纳西城市生活的重要线索。",
     "summary_en": "Lijiang Old Town comprises Dayan, Baisha and Shuhe, following the terrain and a canal network fed by springs from Yulong Snow Mountain. Timber-framed, tile-roofed dwellings combine Naxi, Han and Tibetan influences, while waterways, lanes and bridges shape a distinctive habitat formed through centuries of cultural exchange.",
     "tags": []
   },
@@ -6379,7 +6379,7 @@
     "type": "building",
     "title": "留园",
     "title_en": "Lingering Garden",
-    "summary": "留园位于苏州，1593年始建，是大型古典私家园林。厅堂、庭院与太湖石相互组织，建筑空间变化丰富，体现江南园林以小见大的造园传统。",
+    "summary": "留园位于苏州，1593年始建，是大型古典私家园林。厅堂、庭院、曲廊与太湖石相互组织，冠云峰、楠木殿和连续变化的框景把有限园地拉成多重空间；它体现江南园林以小见大、移步换景的造园传统，1997年列入世界遗产。",
     "summary_en": "The Lingering Garden in Suzhou, first built in 1593, is a large classical private garden. Its halls, courtyards, and Taihu limestone formations create richly varied spaces, reflecting the Jiangnan tradition of suggesting expansive landscapes within a confined site.",
     "tags": []
   },
@@ -6515,7 +6515,7 @@
     "type": "building",
     "title": "隆兴寺摩尼殿",
     "title_en": "Moni Hall of Longxing Temple",
-    "summary": "隆兴寺摩尼殿位于河北正定，1052年始建。方形殿身四面正中各出歇山式抱厦，形成十字形平面；檐下斗拱宏大疏朗，殿内保存宋代五尊泥塑与大面积佛教壁画，是宋代寺院殿堂的重要实例。",
+    "summary": "隆兴寺摩尼殿位于河北正定，1052年始建。方形殿身四面正中各出歇山式抱厦，形成十字形平面；檐下斗拱宏大疏朗，殿内保存宋代五尊泥塑与大面积佛教壁画。其形制在现存宋代寺院殿堂中较为罕见，是研究宋代木构、塑像与壁画的重要实例。",
     "summary_en": "The Moni Hall of Longxing Temple in Zhengding, Hebei, was first built in 1052. A square hall with a hip-and-gable projecting porch on each side creates a cross-shaped plan. Large, widely spaced bracket sets, five Song-dynasty clay sculptures, and extensive Buddhist murals distinguish this important temple hall.",
     "tags": []
   },
@@ -6909,7 +6909,7 @@
     "type": "building",
     "title": "网师园",
     "title_en": "Master of the Nets Garden",
-    "summary": "网师园位于苏州，1174年始建，为中型府宅园林。全园分为东部宅院、中部山水主园和西部内园，池周亭阁尺度小巧，体现江南中小型园林的精细布局。",
+    "summary": "网师园位于苏州，1174年始建，是中型府宅园林。全园分东部宅院、中部山水主园和西部内园，池周亭阁尺度小巧，殿春簃等庭院把居住、读书与观景叠在一起；它以紧凑布局和精细对景体现江南中小型园林的成熟手法。",
     "summary_en": "The Master of the Nets Garden in Suzhou, first built in 1174, is a medium-sized residence garden. An eastern residential quarter, central landscape garden, and western inner garden organize the site, while small pavilions around the pools demonstrate the refined spatial composition of Jiangnan gardens.",
     "tags": []
   },
@@ -6948,7 +6948,7 @@
     "type": "style",
     "title": "玛雅建筑",
     "title_en": "Maya Architecture",
-    "summary": "玛雅建筑以围绕礼仪中心组织的城市、宫殿和神庙见长；本条目以古典期帕伦克为例，其精致浮雕、灰泥装饰、尖拱顶、高脊屋顶、内殿和连廊，将王权叙事与宗教信仰融入城市及自然景观。",
+    "summary": "玛雅建筑以围绕礼仪中心组织的城市、宫殿和神庙见长；本条目以古典期帕伦克为例，其精致浮雕、灰泥装饰、尖拱顶、高脊屋顶、内殿和连廊，将王权叙事与宗教信仰融入城市及自然景观。金字塔、球场和广场共同构成玛雅城市生活的仪式框架。",
     "summary_en": "Maya architecture organizes cities, palaces and temples around ceremonial centres. This entry focuses on Classic-period Palenque, where refined reliefs, stucco decoration, ogival vaults, high roof crests, interior sanctuaries and galleries weave royal narratives and religious beliefs into the city and its landscape.",
     "tags": []
   },
@@ -7133,7 +7133,7 @@
     "type": "style",
     "title": "美索不达米亚建筑",
     "title_en": "Mesopotamian Architecture",
-    "summary": "美索不达米亚建筑以巨型泥砖高台和阶梯式塔庙为代表，层层收分的平台承托顶部神庙，构成城市的重要宗教景观；这一传统从公元前4千纪末延续至波斯时期。",
+    "summary": "美索不达米亚建筑以巨型泥砖高台和阶梯式塔庙为代表，层层收分的平台承托顶部神庙，构成城市重要的宗教景观。乌尔大塔庙等遗存显示，拱券、砖砌装饰与水利技术也在此发展；这一传统从公元前4千纪末延续至波斯时期。",
     "summary_en": "Mesopotamian architecture is represented by monumental mud-brick platforms and stepped ziggurats, whose receding terraces carried temples above the city. This religious building tradition developed by the late fourth millennium BCE and continued until Persian times.",
     "tags": []
   },
@@ -7264,7 +7264,7 @@
     "type": "style",
     "title": "现代主义",
     "title_en": "Modernism",
-    "summary": "20世纪前期兴起，以功能为出发点，运用钢、玻璃和混凝土等现代材料，形成简洁几何、开放明亮和少装饰的空间，回应工业化社会的新生活。",
+    "summary": "现代主义建筑20世纪前期兴起，以功能为出发点，运用钢、玻璃和钢筋混凝土等材料，形成简洁几何、开放平面与少装饰的空间。它回应工业化城市和新生活需求，也因忽视地方气候、历史与使用者差异而不断受到反思和修正。",
     "summary_en": "Emerging in the early 20th century, Modernism begins with function and uses steel, glass and concrete to create simple geometric forms, open light-filled interiors and minimal ornament for an industrial society.",
     "tags": []
   },
@@ -7566,7 +7566,7 @@
     "type": "building",
     "title": "南禅寺大殿",
     "title_en": "Main Hall of Nanchan Temple",
-    "summary": "南禅寺大殿位于山西五台，重建于唐建中三年（782年）。大殿面阔、进深各三间，采用单檐歇山顶，出檐深远、屋顶平缓，殿内保留同时期彩塑，是唐代木构与彩塑的重要实例。",
+    "summary": "南禅寺大殿位于山西五台，重建于唐建中三年（782年）。大殿面阔、进深各三间，采用单檐歇山顶，出檐深远、屋顶平缓，殿内保留同时期彩塑；其结构简洁而比例舒展，是中国现存最早木构建筑之一，为研究唐代建筑提供了珍贵实物。",
     "summary_en": "The Main Hall of Nanchan Temple in Wutai, Shanxi, was rebuilt in 782. Three bays wide and deep, it has a single-eaved hip-and-gable roof, deep overhangs, and a gently sloping roof profile. Tang-dynasty painted sculptures inside make the hall an important survivor of early Chinese timber architecture and sculpture.",
     "tags": []
   },
@@ -7899,7 +7899,7 @@
     "type": "building",
     "title": "巴黎圣母院",
     "title_en": "Notre-Dame de Paris",
-    "summary": "巴黎圣母院位于巴黎西岱岛，是一座始于1163年、分期兴建近两个世纪的法国哥特式天主教堂，以双塔、玫瑰窗和飞扶壁著称。",
+    "summary": "巴黎圣母院位于巴黎西岱岛，1163年始建、前后延续近两个世纪，是法国哥特式天主教堂的代表。西立面双塔、三座玫瑰窗、飞扶壁与雕刻门廊共同构成经典形象；它经历大革命与2019年火灾后的修复，仍是巴黎城市记忆与公共生活的核心。",
     "summary_en": "Notre-Dame de Paris is a French Gothic Catholic cathedral on the Île de la Cité in Paris. Construction began in 1163 and continued for nearly two centuries; the cathedral is noted for its twin towers, rose windows, and flying buttresses.",
     "tags": [
       "religion",
@@ -7980,7 +7980,7 @@
     "type": "building",
     "title": "奥克兰旧总督府",
     "title_en": "Old Government House, Auckland",
-    "summary": "奥克兰旧总督府建于 1856 年，原为新西兰总督官邸，由殖民地建筑师里德·伍德设计，属意大利式别墅风格。总督府迁往惠灵顿后，建筑交由奥克兰大学使用，现为该校礼仪与会议场所。",
+    "summary": "奥克兰旧总督府建于1856年，原为新西兰总督官邸，由殖民地建筑师里德·伍德设计，属意大利式别墅风格。总督府迁往惠灵顿后，建筑交由奥克兰大学使用，现为该校礼仪与会议场所；它也是新西兰殖民地行政建筑与城市记忆的重要见证。",
     "summary_en": "Old Government House in Auckland was completed in 1856 as the residence of New Zealand governors, designed by the colonial architect Reader Wood in an Italianate villa manner. After the vice-regal residence moved to Wellington, the building passed to the University of Auckland and now serves as its ceremonial venue.",
     "tags": []
   },
@@ -8168,7 +8168,7 @@
     "type": "style",
     "title": "奥斯曼建筑",
     "title_en": "Ottoman Architecture",
-    "summary": "奥斯曼建筑以清真寺与附属宗教、教育和商业建筑组成的复合体著称；米马尔·锡南设计的赛里米耶建筑群，以中央大穹顶、四座纤细宣礼塔和庭院—礼拜堂组织体现帝国清真寺建筑的高度成就。",
+    "summary": "奥斯曼建筑以清真寺与附属宗教、教育和商业建筑组成的复合体著称；米马尔·锡南设计的赛里米耶建筑群，以中央大穹顶、四座纤细宣礼塔和庭院—礼拜堂组织体现帝国清真寺建筑的高度成就。穹顶结构、声学、瓷砖装饰与城市天际线共同塑造了奥斯曼建筑的身份。",
     "summary_en": "Ottoman architecture is noted for mosque complexes combining religious, educational and commercial buildings. Mimar Sinan’s Selimiye Complex, with its central dome, four slender minarets and courtyard-to-prayer-hall sequence, represents a high point of imperial Ottoman mosque design.",
     "tags": []
   },
@@ -8725,7 +8725,7 @@
     "type": "building",
     "title": "法塔赫布尔西格里",
     "title_en": "Fatehpur Sikri",
-    "summary": "法塔赫布尔西格里由莫卧儿皇帝阿克巴于16世纪后半期兴建，1571至1585年间作为帝国都城；红砂岩建筑群融合印度与波斯风格，包含贾玛清真寺，1986年列入世界遗产。",
+    "summary": "法塔赫布尔西格里由莫卧儿皇帝阿克巴于16世纪后半期兴建，1571至1585年间作为帝国都城。红砂岩建筑群融合印度与波斯风格，包含贾玛清真寺、胜利门、宫殿与庭院；因水源和战略原因迁都阿格拉后逐渐荒废，1986年列入世界遗产。",
     "summary_en": "Fatehpur Sikri was built by the Mughal emperor Akbar in the second half of the 16th century and served as the imperial capital from 1571 to 1585. Its red-sandstone ensembles blend Indian and Persian styles and include the Jama Masjid; it was inscribed in 1986.",
     "tags": []
   },
@@ -8734,7 +8734,7 @@
     "type": "building",
     "title": "乔治市历史城区",
     "title_en": "Historic City of George Town",
-    "summary": "乔治市是马六甲海峡历史城市世界遗产的组成部分，其住宅与商业建筑体现18世纪末以来的英国殖民时期；它与马六甲共同见证东西方五百余年的贸易与文化交流，2008年列入世界遗产名录。",
+    "summary": "乔治市是马六甲海峡历史城市世界遗产的组成部分，其住宅与商业建筑体现18世纪末以来的英国殖民时期；它与马六甲共同见证东西方五百余年的贸易与文化交流，2008年列入世界遗产名录。乔治市的老街区、宗祠、清真寺与骑楼共同保存了多族群城市的生活形态，也使这里成为马来亚近代城市史的重要见证。",
     "summary_en": "George Town forms part of the World Heritage property of the Historic Cities of the Straits of Malacca. Its residential and commercial buildings represent the British era from the end of the 18th century, and together with Melaka it testifies to over 500 years of trade and cultural exchange. It was inscribed in 2008.",
     "tags": []
   },
@@ -8752,7 +8752,7 @@
     "type": "building",
     "title": "美山圣地",
     "title_en": "My Son Sanctuary",
-    "summary": "美山圣地位于越南广南省，是占婆王国4至13世纪的宗教与政治中心；现存多组烧砖塔庙，以印度教湿婆信仰与砂岩浮雕为特征，1999年列入世界遗产名录。",
+    "summary": "美山圣地位于越南广南省，是占婆王国4至13世纪的宗教与政治中心。现存多组烧砖塔庙，以印度教湿婆信仰、砂岩浮雕和砖砌拱顶为特征；遗址在山谷中形成连续的祭祀景观，1999年列入世界遗产，是东南亚印度教建筑的重要见证。",
     "summary_en": "My Son Sanctuary lies in Quang Nam Province and was the religious and political capital of the Champa Kingdom between the 4th and 13th centuries. Its surviving fired-brick tower temples reflect Hindu, especially Shaivite, worship and sandstone relief carving; it was inscribed in 1999.",
     "tags": []
   },
@@ -8761,7 +8761,7 @@
     "type": "building",
     "title": "柏威夏寺",
     "title_en": "Temple of Preah Vihear",
-    "summary": "柏威夏寺位于俯瞰柬埔寨平原的高原边缘，供奉湿婆，沿约800米轴线串联圣所与阶梯；主体属11世纪上半叶，历史可上溯至9世纪的隐修院，2008年列入世界遗产名录。",
+    "summary": "柏威夏寺位于俯瞰柬埔寨平原的高原边缘，供奉湿婆，沿约800米轴线串联圣所与阶梯；主体属11世纪上半叶，历史可上溯至9世纪的隐修院。寺庙以连续山门、庭院和朝向平原的轴线组织朝圣路径，2008年列入世界遗产，也是泰柬边境文化景观争议的焦点。",
     "summary_en": "The Temple of Preah Vihear stands on the edge of a plateau dominating the Cambodian plain and is dedicated to Shiva. Sanctuaries and staircases stretch along an 800-metre axis; the main temple dates to the first half of the 11th century, with origins in a 9th-century hermitage. It was inscribed in 2008.",
     "tags": []
   },
@@ -8770,7 +8770,7 @@
     "type": "building",
     "title": "康提圣城",
     "title_en": "Sacred City of Kandy",
-    "summary": "康提圣城是僧伽罗诸王的最后都城，英国于1815年占领此地；城中佛牙寺供奉佛陀圣牙，是著名朝圣地点，1988年作为文化遗产列入世界遗产名录。",
+    "summary": "康提圣城是僧伽罗诸王的最后都城，1815年被英国占领。城中佛牙寺供奉佛陀圣牙，是南亚重要朝圣地；王宫、佛牙寺与围绕圣湖的城市空间共同见证僧伽罗王权与佛教传统，1988年作为文化遗产列入世界遗产名录。",
     "summary_en": "The Sacred City of Kandy was the last capital of the Sinhala kings until the British occupation of 1815. It contains the Temple of the Tooth Relic, a famous pilgrimage site, and was inscribed on the World Heritage List in 1988.",
     "tags": []
   },
@@ -8797,7 +8797,7 @@
     "type": "building",
     "title": "锡吉里亚古城",
     "title_en": "Ancient City of Sigiriya",
-    "summary": "锡吉里亚古城是迦叶波一世（477—495年）在约180米高的花岗岩山峰上修建的都城遗址，砖与灰泥筑成的巨狮口部通向山顶的长廊与阶梯，1982年列入世界遗产名录。",
+    "summary": "锡吉里亚古城是迦叶波一世（477—495年）在约180米高的花岗岩山峰上修建的都城遗址。砖与灰泥筑成的巨狮口部通向山顶长廊与阶梯，岩壁壁画、花园、水池和防御设施把王权、宗教与景观组织在一起；1982年列入世界遗产。",
     "summary_en": "The Ancient City of Sigiriya was the capital built by King Kassapa I (477-495) on a granite peak about 180 metres high. Galleries and staircases emerge from the mouth of a gigantic brick-and-plaster lion and provide access to the summit; the property was inscribed in 1982.",
     "tags": []
   },
@@ -9085,7 +9085,7 @@
     "type": "building",
     "title": "古代梅尔夫历史文化公园",
     "title_en": "State Historical and Cultural Park “Ancient Merv”",
-    "summary": "梅尔夫是土库曼斯坦马雷州丝路绿洲城市遗址，遗迹跨越约四千年。厄尔克卡拉、吉亚乌尔卡拉与塞尔柱时期的苏丹卡拉相继兴建，苏丹桑贾尔陵墓以砖工、灰泥雕刻和壁画著称。",
+    "summary": "梅尔夫是土库曼斯坦马雷州丝路绿洲城市遗址，遗迹跨越约四千年。厄尔克卡拉、吉亚乌尔卡拉与塞尔柱时期的苏丹卡拉相继兴建，苏丹桑贾尔陵墓以砖工、灰泥雕刻和壁画著称；城市依赖灌溉绿洲与跨中亚贸易，1999年列入世界遗产。",
     "summary_en": "Ancient Merv is a Silk Road oasis site in Turkmenistan's Mary province whose remains span some four thousand years. Erk Kala, Gyaur Kala and medieval Sultan Kala succeed one another; the Mausoleum of Sultan Sanjar is noted for brickwork, carved stucco and murals.",
     "tags": []
   },
@@ -9157,7 +9157,7 @@
     "type": "building",
     "title": "苏莱曼托圣山",
     "title_en": "Sulaiman-Too Sacred Mountain",
-    "summary": "苏莱曼托山俯瞰吉尔吉斯斯坦奥什城与费尔加纳谷地，至少一千五百年来被视为圣山。五座山峰与山坡保存古代祭祀遗址、岩画洞窟和16世纪重建的清真寺，崇拜融合伊斯兰教与前伊斯兰信仰。",
+    "summary": "苏莱曼托山俯瞰吉尔吉斯斯坦奥什城与费尔加纳谷地，至少一千五百年来被视为圣山。五座山峰与山坡保存古代祭祀遗址、岩画洞窟和16世纪重建的清真寺，崇拜融合伊斯兰教与前伊斯兰信仰。2009年，这处圣山作为中亚重要的圣山遗产列入世界遗产名录。",
     "summary_en": "Sulaiman-Too overlooks Osh and the Fergana Valley in Kyrgyzstan and has been revered as a sacred mountain for at least a millennium and a half. Its five peaks hold cult places, petroglyph caves and largely reconstructed 16th-century mosques, blending Islamic and pre-Islamic belief.",
     "tags": []
   },
@@ -9544,7 +9544,7 @@
     "type": "building",
     "title": "巴勒贝克",
     "title_en": "Baalbek",
-    "summary": "巴勒贝克原为腓尼基城市，希腊化时期称赫利奥波利斯，罗马时期成为朱庇特圣所的朝圣地。神庙群位于贝卡谷地边缘，以巨型石构、朱庇特神庙与巴卡斯神庙闻名，1984年列入世界遗产名录。",
+    "summary": "巴勒贝克原为腓尼基城市，希腊化时期称赫利奥波利斯，罗马时期成为朱庇特圣所的朝圣地。神庙群位于贝卡谷地边缘，以巨型石构、朱庇特神庙与巴卡斯神庙闻名，1984年列入世界遗产名录。巴勒贝克的巨型石构与神庙轴线展示了罗马帝国在黎凡特地区的建筑雄心，其采石场中未完成的巨石至今仍引发工程史讨论。",
     "summary_en": "Baalbek was a Phoenician city called Heliopolis in the Hellenistic period and a Roman pilgrimage centre dedicated to Jupiter. Its temple complex on the edge of the Bekaa plain is noted for colossal stonework, the Temple of Jupiter and the Temple of Bacchus; it was inscribed in 1984.",
     "tags": []
   },
@@ -10472,7 +10472,7 @@
     "type": "institution",
     "title": "故宫博物院",
     "title_en": "The Palace Museum",
-    "summary": "故宫博物院成立于1925年10月10日，以明清皇宫紫禁城和宫廷旧藏为基础，是大型综合性古代艺术博物馆，承担宫殿建筑与文物的收藏、保护、研究和展示工作。",
+    "summary": "故宫博物院成立于1925年10月10日，以明清皇宫紫禁城和宫廷旧藏为基础，是大型综合性古代艺术博物馆。它承担宫殿建筑与书画、陶瓷、玉器、钟表等文物的收藏、保护、研究和展示，也把帝王宫禁转化为公众可以进入和讨论的历史空间。",
     "summary_en": "Founded on 10 October 1925 and based on the Ming and Qing imperial palace and its former collections, The Palace Museum is a comprehensive museum of ancient art that preserves, studies and displays the palace complex and its cultural relics.",
     "tags": []
   },
@@ -10609,7 +10609,7 @@
     "type": "building",
     "title": "万神殿",
     "title_en": "Pantheon",
-    "summary": "万神殿位于罗马战神广场，现存建筑约于公元121年在哈德良主持下完成，以列柱门廊、圆形穹顶和中央天眼著称，后改为教堂并持续使用。",
+    "summary": "万神殿位于罗马战神广场，现存建筑约于公元121年在哈德良主持下完成。列柱门廊通向圆形殿身，直径约43米的穹顶以中央天眼采光，形成静穆而统一的空间；它后来改为教堂并持续使用，对文艺复兴及近代公共建筑影响深远。",
     "summary_en": "The Pantheon stands in the Campus Martius in Rome, and its present form was completed under Hadrian around 121 CE. It is distinguished by a columned portico, a circular dome, and a central oculus; it later became a church and has remained in continuous use.",
     "tags": [
       "religion",
@@ -10636,7 +10636,7 @@
     "type": "place",
     "title": "巴黎",
     "title_en": "Paris",
-    "summary": "巴黎塞纳河两岸以桥梁、码头、岛屿和沿河建筑构成连续的历史城市景观。从巴黎圣母院、卢浮宫到埃菲尔铁塔，不同时期的杰作层层叠合；奥斯曼的广场与大道规划更影响了世界多地城市设计。",
+    "summary": "巴黎塞纳河两岸以桥梁、码头、岛屿和沿河建筑构成连续的历史城市景观。从巴黎圣母院、卢浮宫到埃菲尔铁塔，不同时期的杰作层层叠合；奥斯曼的广场与大道规划更影响了世界多地城市设计。塞纳河沿岸的这套城市景观于1991年列入世界遗产，巴黎的滨河空间也因此成为观察城市连续性的关键样本。",
     "summary_en": "The banks of the Seine in Paris form a continuous historic urban landscape of bridges, quays, islands, and riverside architecture. Masterpieces from Notre-Dame and the Louvre to the Eiffel Tower layer different periods of the city's history, while Haussmann's squares and boulevards influenced urban planning worldwide.",
     "tags": []
   },
@@ -10663,7 +10663,7 @@
     "type": "building",
     "title": "帕特农神庙",
     "title_en": "Parthenon",
-    "summary": "帕特农神庙位于雅典卫城，是公元前5世纪为雅典娜建造的古希腊神庙，以多立克柱式、严谨比例和雕塑装饰著称，并成为古希腊建筑的重要象征。",
+    "summary": "帕特农神庙位于雅典卫城，公元前5世纪为雅典娜而建，是多立克柱式神庙的典范。环绕柱廊、严谨比例、山花与檐壁雕塑共同构成古希腊建筑的高峰；它历经神庙、教堂、清真寺与遗址的身份变化，仍是西方建筑史的重要象征。",
     "summary_en": "The Parthenon stands on the Acropolis of Athens and is an ancient Greek temple dedicated to Athena in the fifth century BCE. It is renowned for its Doric columns, carefully controlled proportions, and sculptural decoration, and remains a major symbol of ancient Greek architecture.",
     "tags": [
       "religion",
@@ -10732,7 +10732,7 @@
     "type": "style",
     "title": "波斯建筑",
     "title_en": "Persian Architecture",
-    "summary": "本条目以帕萨尔加德的早期阿契美尼德王宫建筑为代表：城门、听政殿、居住宫殿与陵墓，以及四分区园林，以精致细部和竖向节奏融合帝国境内多种文化传统。",
+    "summary": "波斯建筑以帕萨尔加德的早期阿契美尼德王宫为代表：城门、听政殿、居住宫殿、陵墓与四分区园林，以精致细部和竖向节奏融合帝国境内多种文化传统。波斯波利斯的平台、柱厅与浮雕进一步把王权仪式和跨区域工艺推向宏大尺度。",
     "summary_en": "This entry focuses on early Achaemenid royal architecture at Pasargadae, where gatehouses, audience and residential palaces, Cyrus’s tomb and four-part gardens combine refined detail and vertical rhythm with influences drawn from the empire’s diverse cultures.",
     "tags": []
   },
@@ -11098,7 +11098,7 @@
     "type": "institution",
     "title": "普利兹克建筑奖",
     "title_en": "Pritzker Architecture Prize",
-    "summary": "普利兹克建筑奖是由芝加哥普利兹克家族通过凯悦基金会于1979年创立的国际建筑奖，每年授予一位或多位在世建筑师，以表彰其对人类与建筑环境的持久贡献。",
+    "summary": "普利兹克建筑奖由芝加哥普利兹克家族通过凯悦基金会于1979年创立，每年授予一位或多位在世建筑师，表彰其对人类与建筑环境的持久贡献。奖项把专业声望、公共传播和建筑文化讨论连接起来，获奖者作品也成为理解当代建筑潮流的重要索引。",
     "summary_en": "Established in 1979 by Chicago’s Pritzker family through the Hyatt Foundation, the Pritzker Architecture Prize is an international annual award honouring one or more living architects for enduring contributions to humanity and the built environment.",
     "tags": []
   },
@@ -11143,7 +11143,7 @@
     "type": "building",
     "title": "吉萨金字塔群",
     "title_en": "Pyramids of Giza",
-    "summary": "吉萨金字塔群位于尼罗河西岸的孟菲斯墓地，是古王国时期皇家陵墓建筑群。三座主要金字塔与狮身人面像、附属庙宇和墓葬共同构成礼仪性景观，胡夫金字塔是现存唯一的世界七大古代奇迹。",
+    "summary": "吉萨金字塔群位于尼罗河西岸的孟菲斯墓地，是古王国时期皇家陵墓建筑群。三座主要金字塔与狮身人面像、附属庙宇和墓葬共同构成礼仪性景观，胡夫金字塔是现存唯一的世界七大古代奇迹；其精确朝向、巨石运输与组织方式仍是建筑史和考古学的重要问题。",
     "summary_en": "The Pyramids of Giza stand in the necropolis of Memphis on the west bank of the Nile and form a royal funerary ensemble of the Old Kingdom. The three main pyramids belong to a ceremonial landscape of temples, subsidiary tombs and the Great Sphinx; the Great Pyramid of Khufu is the only surviving wonder of the ancient world.",
     "tags": []
   },
@@ -11227,7 +11227,7 @@
     "type": "building",
     "title": "清净寺",
     "title_en": "Qingjing Mosque",
-    "summary": "清净寺始建于11世纪，是泉州宋元世界海洋商贸中心遗产地中的伊斯兰宗教建筑。它与城内其他宗教遗迹共同见证了宋元时期泉州作为海上贸易枢纽的多元信仰与文化交流。",
+    "summary": "清净寺始建于11世纪，是泉州宋元世界海洋商贸中心遗产地中的伊斯兰宗教建筑。它的石砌门楼、奉天坛遗址与阿拉伯文碑刻，与城内佛教、道教和民间信仰遗迹并置，共同见证宋元泉州作为海上贸易枢纽的多元信仰与跨文化交流。",
     "summary_en": "Founded in the 11th century, Qingjing Mosque is an Islamic religious building within the World Heritage property of Quanzhou, the maritime emporium of Song-Yuan China. Together with the city's other religious remains, it testifies to the coexistence of faiths and the cultural exchange fostered by Quanzhou's maritime trade.",
     "tags": []
   },
@@ -11836,7 +11836,7 @@
     "type": "style",
     "title": "罗曼式建筑",
     "title_en": "Romanesque Architecture",
-    "summary": "罗曼式建筑以厚墙、圆拱、筒形或交叉拱顶和粗壮墩柱形成沉稳厚重的教堂空间。修道院与朝圣教堂常设中殿、侧廊、横厅、钟楼与辐射小堂，大型石雕在同一时期迎来重要复兴。",
+    "summary": "罗曼式建筑以厚墙、圆拱、筒形或交叉拱顶和粗壮墩柱形成沉稳厚重的教堂空间。修道院与朝圣教堂常设中殿、侧廊、横厅、钟楼与辐射小堂，大型石雕在同一时期迎来重要复兴；比萨斜塔、施派尔大教堂等展现地方差异与共同的结构逻辑。",
     "summary_en": "Romanesque architecture used thick walls, round arches, barrel or groin vaults and sturdy piers to create solid, weighty church interiors. Monastic and pilgrimage churches commonly combined naves, aisles, transepts, towers and radiating chapels, while large-scale stone sculpture underwent a major revival.",
     "tags": [
       "round-arch",
@@ -13204,7 +13204,7 @@
     "type": "place",
     "title": "苏州",
     "title_en": "Suzhou",
-    "summary": "苏州以11至19世纪的九座古典园林展现了中国园林艺术的高度。园林在有限空间中以水、石、植物和建筑微缩自然，融合文人审美、隐逸文化、江南工艺与城市生活。",
+    "summary": "苏州以11至19世纪的九座古典园林展现中国园林艺术的高度。园林在有限空间中以水、石、植物和建筑微缩自然，融合文人审美、隐逸文化、江南工艺与城市生活；拙政园、留园、网师园等分别以水面、庭院和精致尺度呈现不同造园路径。",
     "summary_en": "Suzhou's nine classical gardens, dating from the 11th to 19th centuries, are masterpieces of Chinese garden design. Within limited urban spaces, water, rocks, plants, and buildings miniature natural landscapes while integrating literati aesthetics, reclusion, Jiangnan craftsmanship, and city life.",
     "tags": []
   },
@@ -13213,7 +13213,7 @@
     "type": "institution",
     "title": "苏州博物馆",
     "title_en": "Suzhou Museum",
-    "summary": "苏州博物馆成立于1960年1月1日，是收藏、展览、研究和推广苏州历史、文化与艺术的综合性博物馆。贝聿铭设计的新馆于2006年10月6日开放，将现代元素融入中国传统及苏州建筑。",
+    "summary": "苏州博物馆成立于1960年1月1日，是收藏、展览、研究和推广苏州历史、文化与艺术的综合性博物馆。贝聿铭设计的新馆于2006年10月6日开放，将现代元素融入中国传统及苏州建筑。新馆以白墙、灰瓦、庭院与几何体量回应苏州民居，并把传统园林的借景与光线组织转译为现代博物馆空间。",
     "summary_en": "Established on 1 January 1960, Suzhou Museum collects, exhibits, researches and promotes the history, culture and art of Suzhou. Its new building, designed by Ieoh Ming Pei and opened on 6 October 2006, integrates modern elements into traditional Chinese and Suzhou architecture.",
     "tags": []
   },
@@ -13361,7 +13361,7 @@
     "type": "building",
     "title": "泰姬陵",
     "title_en": "Taj Mahal",
-    "summary": "泰姬陵位于印度阿格拉，是沙·贾汗为纪念穆姆塔兹·玛哈尔修建的白色大理石陵墓，主体建于1632—1648年，以对称布局、中央穹顶和精细镶嵌装饰体现莫卧儿建筑成就。",
+    "summary": "泰姬陵位于印度阿格拉，是沙·贾汗为纪念穆姆塔兹·玛哈尔修建的白色大理石陵墓，主体建于1632—1648年。对称布局、中央穹顶、四座宣礼塔与精细镶嵌装饰体现莫卧儿建筑成就；陵墓、花园、清真寺和迎宾馆共同构成完整建筑群，1983年列入世界遗产。",
     "summary_en": "The Taj Mahal is a white marble mausoleum in Agra, India, built by Shah Jahan in memory of Mumtaz Mahal. Its principal mausoleum dates from 1632 to 1648 and is celebrated for its symmetrical composition, central dome, and intricate inlaid decoration, which exemplify Mughal architecture.",
     "tags": [
       "death",
@@ -13578,7 +13578,7 @@
     "type": "building",
     "title": "天坛",
     "title_en": "Temple of Heaven",
-    "summary": "天坛始建于1420年，是明清皇帝祭天、祈谷的皇家礼仪建筑群。圜丘坛、皇穹宇与祈年殿沿南北轴线布置，以圆丘、方坛及数字与空间关系表达天地观念。",
+    "summary": "天坛始建于1420年，是明清皇帝祭天、祈谷的皇家礼仪建筑群。圜丘坛、皇穹宇与祈年殿沿南北轴线布置，以圆丘、方坛、蓝色琉璃瓦和数字关系表达天地观念；1998年列入世界遗产，是中国古代祭祀建筑与宇宙观的集中体现。",
     "summary_en": "Founded in 1420, the Temple of Heaven was the imperial ceremonial complex for Ming and Qing sacrifices to heaven and prayers for harvests. Its Circular Mound Altar, Imperial Vault of Heaven, and Hall of Prayer for Good Harvests form a north–south axis expressing Chinese conceptions of heaven, earth, and imperial ritual.",
     "tags": []
   },
@@ -14406,7 +14406,7 @@
     "type": "building",
     "title": "凡尔赛宫",
     "title_en": "Palace of Versailles",
-    "summary": "凡尔赛宫位于巴黎西南，是路易十四至路易十六时期法国王室的居所与权力中心。宫殿、镜厅、特里亚农建筑与勒诺特尔设计的轴线花园共同构成宏大整体，成为欧洲宫廷建筑和景观设计的重要范本。",
+    "summary": "凡尔赛宫位于巴黎西南，是路易十四至路易十六时期法国王室的居所与权力中心。宫殿、镜厅、特里亚农建筑与勒诺特尔设计的轴线花园共同构成宏大整体，成为欧洲宫廷建筑和景观设计的重要范本。凡尔赛宫及园林于1979年列入世界遗产，其轴线、镜厅与花园构图后来被欧洲多座宫廷效仿，也成为权力景观的经典范本。",
     "summary_en": "The Palace of Versailles lies south-west of Paris and served as the residence and centre of power of the French monarchy from Louis XIV to Louis XVI. The palace, Hall of Mirrors, Trianon buildings and Le Nôtre's axial gardens form a monumental ensemble that became an influential model for European court architecture and landscape design.",
     "tags": []
   },
@@ -14846,7 +14846,7 @@
     "type": "building",
     "title": "惠灵顿植物园",
     "title_en": "Wellington Botanic Garden",
-    "summary": "惠灵顿植物园建于 1868 年，占地约 25 公顷，位于城市西侧山坡，从缆车顶端一直延伸到市区。园内包含原生森林、玫瑰园、秋海棠温室与天文台，是新西兰最早设立的公共植物园之一。",
+    "summary": "惠灵顿植物园建于1868年，占地约25公顷，位于城市西侧山坡，从缆车顶端一直延伸到市区。园内包含原生森林、玫瑰园、秋海棠温室与天文台，既是新西兰最早设立的公共植物园之一，也是城市居民日常散步、观察植物和俯瞰海湾的公共空间。",
     "summary_en": "Wellington Botanic Garden was established in 1868 on about 25 hectares of hillside west of the city centre, running from the cable-car terminus down toward the town. It contains native forest, a rose garden, a begonia house and an observatory, and is among New Zealand earliest public botanic gardens.",
     "tags": []
   },
@@ -15046,7 +15046,7 @@
     "type": "place",
     "title": "西安",
     "title_en": "Xi'an",
-    "summary": "西安以唐长安遗存与明代城防体系构成层叠的古都景观。始建于14世纪的城墙沿用唐皇城基址，城门、瓮城、箭楼与护城河组成防御序列；大雁塔等砖塔及佛寺则反映丝绸之路文化交流与佛教传播。",
+    "summary": "西安以唐长安遗存与明代城防体系构成层叠的古都景观。始建于14世纪的城墙沿用唐皇城基址，城门、瓮城、箭楼与护城河组成防御序列；大雁塔等砖塔及佛寺则反映丝绸之路文化交流与佛教传播。西安城墙与钟鼓楼、碑林、大雁塔等遗存共同构成古都历史层，明代城防与唐代里坊记忆在今日城市中仍可辨认。",
     "summary_en": "Xi'an's historic landscape layers Tang Chang'an remains with a Ming defensive system. The 14th-century city wall reused the Tang imperial city foundations, while its gates, barbicans, arrow towers and moat formed a coordinated defence. Brick pagodas such as the Giant Wild Goose Pagoda and their temple complexes reflect Buddhist transmission and Silk Road cultural exchange.",
     "tags": []
   },
@@ -15126,7 +15126,7 @@
     "type": "building",
     "title": "应县木塔",
     "title_en": "Yingxian Wooden Pagoda",
-    "summary": "应县木塔位于山西应县佛宫寺内，1056年始建，为八角形纯木结构楼阁式佛塔。塔外观五层六檐，内部九层，以梁枋、斗拱和内外柱框形成整体，是中国古代高层木构的重要实例。",
+    "summary": "应县木塔位于山西应县佛宫寺内，1056年始建，为八角形纯木结构楼阁式佛塔。塔外观五层六檐，内部九层，以梁枋、斗拱和内外柱框形成整体，历经地震仍保持结构稳定；它是中国古代高层木构的重要实例，也是研究辽代建筑与佛教艺术的关键遗存。",
     "summary_en": "The Yingxian Wooden Pagoda in Fogong Temple, Ying County, Shanxi, was first built in 1056. This octagonal timber Buddhist pagoda appears as five storeys with six eaves but contains nine levels, its beams, bracket sets, and inner and outer column frames forming an integrated timber structure.",
     "tags": []
   },
