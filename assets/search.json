@@ -1832,6 +1832,15 @@
     ]
   },
   {
+    "id": "buddhist-rock-cut",
+    "type": "style",
+    "title": "石窟寺",
+    "title_en": "Buddhist Rock-Cut Architecture",
+    "summary": "石窟寺是在崖壁中开凿出的佛教建筑群，把洞窟、塔柱、佛像、僧房与礼拜路线直接刻入山岩。印度的阿旃陀以支提窟与毗诃罗僧房组成寺院，埃洛拉与象岛把佛教、印度教和耆那教造像并置在同一崖面；中国的敦煌莫高窟、大同云冈、洛阳龙门与天水麦积山则把外来石窟形制与本地雕塑、彩绘和木构檐廊结合。斯里兰卡丹布勒石窟寺以覆岩洞窟和壁画延续同一传统。石窟寺因此既是建筑，也是雕塑、壁画与朝圣行为的综合体。",
+    "summary_en": "Buddhist rock-cut architecture is carved directly into cliffs, combining caves, stupa pillars, Buddha images, monastic cells and pilgrimage routes within the rock mass. Ajanta in India pairs chaitya halls with vihara monasteries; Ellora and Elephanta place Buddhist, Hindu and Jain imagery on the same cliff face. In China, the Mogao caves at Dunhuang, Yungang at Datong, Longmen at Luoyang and Maijishan combine imported cave forms with local sculpture, painting and timber porches. The Dambulla cave temple in Sri Lanka continues the tradition with covered caves and murals. A rock-cut temple is therefore an integrated work of architecture, sculpture, painting and pilgrimage.",
+    "tags": []
+  },
+  {
     "id": "bulguksa-temple",
     "type": "building",
     "title": "佛国寺",
@@ -4679,6 +4688,15 @@
     "tags": [
       "power"
     ]
+  },
+  {
+    "id": "hindu-temple",
+    "type": "style",
+    "title": "印度教神庙",
+    "title_en": "Hindu Temple Architecture",
+    "summary": "印度教神庙以供奉神像的胎室（garbhagriha）为核心，前接柱厅、舞厅与围合院落，形成由外向内、由动到静的空间序列。北印度以曲线上收的希卡拉塔为标志，南印度以层层退台的维马纳与高耸塔门（gopuram）组织城市轴线；克久拉霍、科纳克、马杜赖米娜克希与印度尼西亚普兰巴南、巴厘岛水神庙又把雕刻、水景与仪式路线结合。神庙不仅是礼拜建筑，也是王权、经济与节庆活动的公共中心。",
+    "summary_en": "A Hindu temple is organized around the garbhagriha, the shrine that houses the deity, preceded by columned halls, dance pavilions and enclosing courtyards so that movement runs from the public and active to the secluded and still. North Indian temples are crowned by the curving shikhara; South Indian temples develop stepped vimana towers and tall gopuram gateways that order the city axis. Khajuraho, Konark, the Meenakshi temple at Madurai, Prambanan in Indonesia and the Balinese water temples combine sculpture, water and ritual routes. The temple is not only a place of worship but also a public centre of kingship, economy and festival.",
+    "tags": []
   },
   {
     "id": "hiroshima-peace-memorial",
@@ -14376,6 +14394,15 @@
       "infrastructure",
       "industrial"
     ]
+  },
+  {
+    "id": "vernacular",
+    "type": "style",
+    "title": "乡土建筑",
+    "title_en": "Vernacular Architecture",
+    "summary": "乡土建筑指由地方社群按气候、材料、地形与生活习惯直接营建的建筑传统，通常不依赖专业建筑师图纸，而以师徒、家族与工匠口传方式延续。加勒比查特尔屋以木构、百叶和架空石脚应对湿热与飓风；挪威布吕根的木构仓库群、匈牙利赫尔辛兰带装饰的农舍、马里孔索的设防村落、摩洛哥阿伊特本哈杜的夯土聚落、智利奇洛埃的木构教堂、乌干达卡苏比的草顶王陵、苏门答腊米南加保大屋与新西兰毛利会堂，分别把地方材料、家族结构和仪式空间组织成可持续的聚落秩序。",
+    "summary_en": "Vernacular architecture is the building tradition that a local community develops directly from climate, materials, terrain and everyday life, usually without professional drawings and transmitted through families, guilds and oral craft knowledge. The Caribbean chattel house uses timber, louvres and raised stone footings against heat, humidity and hurricanes; the timber warehouses of Bryggen in Norway, the decorated farmhouses of Hälsingland, the fortified Konso villages, the earthen ksar of Aït-Ben-Haddou, the wooden churches of Chiloé, the thatched royal tombs at Kasubi, the Minangkabau rumah gadang and the Māori wharenui each organize local materials, kinship and ritual into a durable settlement order.",
+    "tags": []
   },
   {
     "id": "verona",
