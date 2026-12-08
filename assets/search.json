@@ -1345,6 +1345,15 @@
     ]
   },
   {
+    "id": "bauhaus",
+    "type": "style",
+    "title": "包豪斯",
+    "title_en": "Bauhaus",
+    "summary": "包豪斯是1919至1933年间存在于德国的设计、建筑与应用艺术学校，先后设于魏玛、德绍和柏林，由瓦尔特·格罗皮乌斯创立。它主张将艺术训练与技术性工艺训练结合，以弥合二者的分离，并把设计导向机器批量生产。其建筑以钢筋混凝土、玻璃和钢等新材料以及骨架结构、玻璃立面为基础，按功能原则把建筑形式还原为基本几何体，拒绝传统的历史象征。1996年魏玛与德绍的包豪斯建筑列入世界遗产名录，2017年扩展至德绍和贝尔瑙，纳入体现简朴设计、功能主义与社会改革理想的建筑。",
+    "summary_en": "The Bauhaus was a German school of design, architecture and applied arts existing from 1919 to 1933, based first in Weimar, then Dessau and finally Berlin, and founded by Walter Gropius. It sought to end the split between art and technical craftsmanship and directed design toward machine manufacture. Its architecture used the new materials of reinforced concrete, glass and steel, along with skeleton construction and glass facades, and reduced built form to primary geometric elements while rejecting traditional historical symbols. The Weimar and Dessau buildings were inscribed on the World Heritage List in 1996; a 2017 extension added sites in Dessau and Bernau representing austere design, functionalism and social reform.",
+    "tags": []
+  },
+  {
     "id": "bauhaus-and-its-sites-in-weimar-dessau-and",
     "type": "building",
     "title": "魏玛、德绍和贝尔瑙的包豪斯建筑及其遗址",
@@ -3000,6 +3009,15 @@
     "tags": []
   },
   {
+    "id": "deconstructivism",
+    "type": "style",
+    "title": "解构主义建筑",
+    "title_en": "Deconstructivist Architecture",
+    "summary": "解构主义建筑在20世纪80年代兴起，其名称由“解构”与“构成主义”两部分合成：前者是1960年代质疑传统思考的哲学与文学分析方式，后者是发端于俄国晚期的艺术与建筑运动。1988年纽约现代艺术博物馆由菲利普·约翰逊与马克·威格利策划的“解构主义建筑”展，汇集了艾森曼、盖里、哈迪德、库哈斯、里伯斯金、屈米与蓝天组。参展作品以不规则几何、扭曲体量和不稳定形态回应并排斥现代主义，又与后现代主义偏装饰性的取向保持距离。",
+    "summary_en": "Deconstructivist architecture emerged in the 1980s. Its name combines 'deconstruction', a 1960s philosophical and literary form of analysis that questioned established thought, and 'Constructivism', an art and architecture movement that began in late imperial Russia. The 1988 MoMA exhibition Deconstructivist Architecture, co-curated by Philip Johnson and Mark Wigley, brought together Peter Eisenman, Frank Gehry, Zaha Hadid, Rem Koolhaas, Daniel Libeskind, Bernard Tschumi and Coop Himmelblau. Their projects used irregular geometry, warped volumes and unstable form as a response to and rejection of modernism, while remaining distinct from the more decorative strand of postmodernism.",
+    "tags": []
+  },
+  {
     "id": "decorated-farmhouses-of-halsingland",
     "type": "building",
     "title": "赫尔辛兰带装饰的农舍",
@@ -4650,6 +4668,15 @@
     "tags": []
   },
   {
+    "id": "high-tech",
+    "type": "style",
+    "title": "高技派建筑",
+    "title_en": "High-Tech Architecture",
+    "summary": "高技派是英国现代主义建筑在20世纪60年代末的发展，强调以工程与新技术来彰显建筑的建造本身。其特点是外露的结构（多为钢或其他金属）、以鲜明色彩区分的管线与设备、平滑致密的玻璃外皮，以及可灵活划分的内部空间。诺曼·福斯特与理查德·罗杰斯是推动这一取向并在1970年代加以实践的关键建筑师。常被列举的作品包括1977年罗杰斯与皮亚诺设计的巴黎蓬皮杜中心、1986年罗杰斯设计的伦敦劳埃德大厦，以及1975年福斯特事务所在伊普斯威奇设计的威利斯·费伯与杜马斯大楼。",
+    "summary_en": "High Tech was a development in British Modernist architecture from the late 1960s that accentuated a building's construction through engineering and new technology. It is characterized by exposed structures usually of steel or other metals, services such as pipes, air ducts and lifts picked out in bright colours, a smooth impervious skin often of glass, and flexible internal zones. Norman Foster and Richard Rogers were the key architects who brought about these changes from the 1970s. Frequently cited works include the Centre Pompidou in Paris (1977) by Rogers and Renzo Piano, the Lloyd's building in London (1986) by Rogers, and the Willis Faber & Dumas building in Ipswich (1975) by Foster Associates.",
+    "tags": []
+  },
+  {
     "id": "hijjas-kasturi",
     "type": "architect",
     "title": "希贾斯·卡斯图里",
@@ -5038,6 +5065,15 @@
     "tags": []
   },
   {
+    "id": "hoysala",
+    "type": "style",
+    "title": "曷萨拉建筑",
+    "title_en": "Hoysala Architecture",
+    "summary": "曷萨拉建筑是11至14世纪今印度卡纳塔克邦曷萨拉王朝发展出的寺庙建筑风格，13世纪达到高峰，代表实例包括贝鲁尔的Chennakeshava寺、哈勒比德的Hoysaleswara寺与索曼纳塔普拉的Keshava寺。联合国教科文组织将其列为由三座最具代表性寺庙组成的系列遗产，指出该风格通过审慎选择当代与往昔的寺庙特征、塑造有别于邻近王国的身份；圣所呈星形，环绕式平台、大型雕塑廊道、多层檐带与覆盖整个建筑表面的超写实石雕构成其显著特征，萨拉传说雕像亦反复出现。New World Encyclopedia将其置于Karnata Dravida传统中：该传统7世纪由巴达米遮娄其开创，11世纪由西遮娄其发展，12世纪在曷萨拉统治下成为独立风格，寺庙中的中古卡纳达语铭文记录了王朝与建筑信息。",
+    "summary_en": "Hoysala architecture is the temple style developed under the Hoysala dynasty in present-day Karnataka between the 11th and 14th centuries, peaking in the 13th century; representative buildings include the Chennakeshava Temple at Belur, the Hoysaleswara Temple at Halebidu and the Keshava Temple at Somanathapura. UNESCO describes the three temples as a serial property and states that the Hoysala style was created by carefully selecting contemporary and past temple features to forge an identity distinct from neighbouring kingdoms. Stellate shrines, a circumambulatory platform, a large sculptural gallery, multi-tiered friezes and hyper-real sculptures covering the entire architectural surface are characteristic, along with sculptures of the Sala legend. New World Encyclopedia places the style in the Karnata Dravida tradition, begun under the Chalukyas of Badami in the 7th century, developed under the Western Chalukyas in the 11th and made independent under the Hoysalas in the 12th; medieval Kannada inscriptions record details of the temples and dynasty.",
+    "tags": []
+  },
+  {
     "id": "huangshan",
     "type": "building",
     "title": "黄山",
@@ -5214,6 +5250,15 @@
     "title_en": "Institut du Monde Arabe",
     "summary": "阿拉伯世界研究所位于巴黎塞纳河畔、朱西厄大学一侧，与圣路易岛隔河相望，1981至1987年建造，1987年12月向公众开放，由让·努维尔与建筑工作室等组成的设计团队完成。南立面由240个“穆沙拉比耶”遮阳装置构成，光电元件随日照调节开合；北立面为铝与玻璃幕墙，内部围绕书塔、展厅与柱厅组织。",
     "summary_en": "The Institut du Monde Arabe stands on the bank of the Seine in Paris, beside the Jussieu campus and facing the Ile Saint-Louis. Designed by a team including Jean Nouvel and Architecture Studio, it was built between 1981 and 1987 and opened to the public in December 1987. Its south facade carries 240 moucharabiehs whose photoelectric cells regulate light; the north side is an aluminium-and-glass curtain wall, while a book tower, galleries and a hypostyle hall organise the interior.",
+    "tags": []
+  },
+  {
+    "id": "international-style",
+    "type": "style",
+    "title": "国际式",
+    "title_en": "International Style",
+    "summary": "国际式是20世纪二三十年代现代建筑的一种倾向，其名称来自1932年纽约现代艺术博物馆的“现代建筑：国际展览”以及亨利－罗素·希契柯克与菲利普·约翰逊为展览所写的同名著作。展览与著作将其原则概括为：以体量而非实体质量来表达建筑、以均衡而非预设对称来组织构图、排除附加装饰。常见的特征还包括形式的极大简化，以及玻璃、钢和混凝土的采用，并强调透明性与结构的诚实表达。1932年展出的作品包括格罗皮乌斯的德绍包豪斯校舍、勒·柯布西耶的萨伏伊别墅和密斯·凡·德·罗的巴塞罗那德国馆。",
+    "summary_en": "The International Style was a major architectural tendency of the 1920s and 1930s. Its name came from the 1932 Museum of Modern Art exhibition Modern Architecture: International Exhibition and the book of the same title by Henry-Russell Hitchcock and Philip Johnson. The exhibition and book set out three principles: the expression of volume rather than mass, balance rather than preconceived symmetry, and the expulsion of applied ornament. Common characteristics also include radical simplification of form, the use of glass, steel and concrete, transparency and the honest expression of structure. Works shown in 1932 included Gropius's Bauhaus School in Dessau, Le Corbusier's Villa Savoye and Mies van der Rohe's German Pavilion at Barcelona.",
     "tags": []
   },
   {
@@ -7262,6 +7307,15 @@
     "tags": []
   },
   {
+    "id": "minimalism",
+    "type": "style",
+    "title": "极简主义",
+    "title_en": "Minimalism",
+    "summary": "极简主义是20世纪60年代主要在美国兴起的艺术与建筑语汇。MoMA将其概括为以简单几何形式、摒弃再现内容为特征，依靠工业技术与理性过程，使用玻璃纤维、铝等商业材料，并常以数学系统决定作品构成。Tate指出它于50年代末出现——Frank Stella的《黑画》1959年在纽约现代艺术博物馆展出——在60至70年代由Carl Andre、Dan Flavin、Donald Judd、Sol LeWitt、Agnes Martin与Robert Morris等人推动；作品不再现外在现实，材料与形式本身即是现实，并被归纳出真实、秩序、简洁与和谐等品质。MoMA另指出，极简主义艺术家有意让作品与周围空间发生关系，使观众在移动中改变感知。这些对几何、材料、秩序与空间经验的强调后来成为建筑讨论中的常用语汇。",
+    "summary_en": "Minimalism is an artistic and architectural vocabulary that arose mainly in the United States in the 1960s. MoMA characterizes it by simple geometric forms without representational content, industrial technologies and rational processes, commercial materials such as fiberglass and aluminum, and the use of mathematical systems to determine composition. Tate traces its emergence to the late 1950s, when Frank Stella's Black Paintings were shown at MoMA in 1959, and its flourishing in the 1960s and 1970s through Carl Andre, Dan Flavin, Donald Judd, Sol LeWitt, Agnes Martin and Robert Morris; the work makes no attempt to represent an outside reality, and Tate associates it with truth, order, simplicity and harmony. A separate MoMA entry notes that Minimalist artists sought to engage the surrounding space and the viewer's shifting perception. These concerns with geometry, materials, order and spatial experience became a recurring vocabulary in architecture.",
+    "tags": []
+  },
+  {
     "id": "minnette-de-silva",
     "type": "architect",
     "title": "米内特·德·席尔瓦",
@@ -7465,6 +7519,15 @@
       "temple",
       "classical"
     ]
+  },
+  {
+    "id": "mudejar",
+    "type": "style",
+    "title": "穆德哈尔建筑",
+    "title_en": "Mudéjar Architecture",
+    "summary": "穆德哈尔建筑是伊比利亚半岛在收复失地运动之后形成的混合建筑与装饰风格。联合国教科文组织指出，阿拉贡的穆德哈尔艺术于12世纪发展，源于当时特殊的政治、社会与文化条件；它受伊斯兰传统影响，同时反映包括哥特式在内的当代欧洲风格，延续至17世纪初，尤以砖与釉面砖在建筑中的精细而富于创造的运用为特征，钟楼尤为突出。大英百科将其年代概括为约12至17世纪，认为它是基督教与阿拉伯观念融合的早期结果，主要表现为多色釉面砖地面与墙裙、素白墙面、雕刻灰泥檐带和装饰繁复的木构顶棚；塞维利亚阿尔巴公爵宫藏有此类室内实例，16世纪蓝色手绘纹样的黄釉砖开始常见。",
+    "summary_en": "Mudéjar architecture is a hybrid building and decorative style that formed in the Iberian Peninsula after the Reconquista. UNESCO states that Mudejar art developed in Aragon in the 12th century from the specific political, social and cultural conditions of post-Reconquista Spain; influenced by Islamic tradition, it also reflected contemporary European styles, especially the Gothic, and persisted until the early 17th century. Its architecture is marked by a refined and inventive use of brick and glazed tiles, most notably in belfries. Britannica dates the style to roughly the 12th–17th centuries and describes it as an early outcome of blended Christian and Arab ideas, consisting of polychrome tiled floors and skirtings, plain white walls, carved stucco friezes and richly decorated beamed wooden ceilings; the Duke of Alba's palace in Seville provides examples, and yellow tiles with freehand blue motifs became common in the 16th century.",
+    "tags": []
   },
   {
     "id": "mughal",
@@ -7740,6 +7803,15 @@
     "title_en": "Nazca Lines",
     "summary": "纳斯卡线条位于秘鲁南部伊卡大区纳斯卡与帕尔帕省的干旱沿海平原，距利马约400公里。公元前8世纪至公元8世纪间，帕拉卡斯与纳斯卡社会移除地表深色砾石、露出浅色地面，绘出数以千计的动物、人物与几何线条，覆盖约75358公顷，构成一处以大地为画布的文化景观。1994年列入世界遗产名录。",
     "summary_en": "The Nazca Lines lie on the arid coastal plain of the Nazca and Palpa provinces in the Ica Region of southern Peru, about 400 km south of Lima. Between the 8th century BC and the 8th century AD, Paracas and Nazca societies removed dark surface gravel to expose lighter ground, drawing thousands of animal, human and geometric figures across some 75,358 hectares. They were inscribed on the World Heritage List in 1994.",
+    "tags": []
+  },
+  {
+    "id": "neoclassical",
+    "type": "style",
+    "title": "新古典主义建筑",
+    "title_en": "Neoclassical Architecture",
+    "summary": "新古典主义建筑复兴了18世纪至19世纪初的古典建筑语言，关注古典整体体量的逻辑，而不是像希腊复兴那样拼用古典构件。其特点是尺度宏大、几何形式简洁、采用希腊尤其是多立克式或罗马细部、戏剧化地运用柱子，并偏爱素墙。对古代简洁趣味的追求是对洛可可装饰过度一种反应；该风格在美国与欧洲盛行，叶卡捷琳娜二世使圣彼得堡成为新古典建筑的集中之地，勒杜在法国的发展中扮演重要角色，风格也传播到拉丁美洲殖民地。",
+    "summary_en": "Neoclassical architecture revived Classical architecture during the 18th and early 19th centuries, concerning itself with the logic of entire Classical volumes rather than reusing Classical parts as in Greek Revival. It is characterized by grandeur of scale, simplicity of geometric forms, Greek especially Doric or Roman detail, dramatic use of columns and a preference for blank walls. The taste for antique simplicity was a reaction to the excesses of Rococo. The style thrived in the United States and Europe, Catherine II transformed St Petersburg into a collection of Neoclassical buildings, Claude-Nicolas Ledoux was a central innovator in France, and the style spread to colonial Latin America.",
     "tags": []
   },
   {
@@ -10162,24 +10234,6 @@
     ]
   },
   {
-    "id": "p3-si01-bauhaus",
-    "type": "style",
-    "title": "包豪斯",
-    "title_en": "Bauhaus",
-    "summary": "包豪斯是1919至1933年间存在于德国的设计、建筑与应用艺术学校，先后设于魏玛、德绍和柏林，由瓦尔特·格罗皮乌斯创立。它主张将艺术训练与技术性工艺训练结合，以弥合二者的分离，并把设计导向机器批量生产。其建筑以钢筋混凝土、玻璃和钢等新材料以及骨架结构、玻璃立面为基础，按功能原则把建筑形式还原为基本几何体，拒绝传统的历史象征。1996年魏玛与德绍的包豪斯建筑列入世界遗产名录，2017年扩展至德绍和贝尔瑙，纳入体现简朴设计、功能主义与社会改革理想的建筑。",
-    "summary_en": "The Bauhaus was a German school of design, architecture and applied arts existing from 1919 to 1933, based first in Weimar, then Dessau and finally Berlin, and founded by Walter Gropius. It sought to end the split between art and technical craftsmanship and directed design toward machine manufacture. Its architecture used the new materials of reinforced concrete, glass and steel, along with skeleton construction and glass facades, and reduced built form to primary geometric elements while rejecting traditional historical symbols. The Weimar and Dessau buildings were inscribed on the World Heritage List in 1996; a 2017 extension added sites in Dessau and Bernau representing austere design, functionalism and social reform.",
-    "tags": []
-  },
-  {
-    "id": "p3-si01-deconstructivism",
-    "type": "style",
-    "title": "解构主义建筑",
-    "title_en": "Deconstructivist Architecture",
-    "summary": "解构主义建筑在20世纪80年代兴起，其名称由“解构”与“构成主义”两部分合成：前者是1960年代质疑传统思考的哲学与文学分析方式，后者是发端于俄国晚期的艺术与建筑运动。1988年纽约现代艺术博物馆由菲利普·约翰逊与马克·威格利策划的“解构主义建筑”展，汇集了艾森曼、盖里、哈迪德、库哈斯、里伯斯金、屈米与蓝天组。参展作品以不规则几何、扭曲体量和不稳定形态回应并排斥现代主义，又与后现代主义偏装饰性的取向保持距离。",
-    "summary_en": "Deconstructivist architecture emerged in the 1980s. Its name combines 'deconstruction', a 1960s philosophical and literary form of analysis that questioned established thought, and 'Constructivism', an art and architecture movement that began in late imperial Russia. The 1988 MoMA exhibition Deconstructivist Architecture, co-curated by Philip Johnson and Mark Wigley, brought together Peter Eisenman, Frank Gehry, Zaha Hadid, Rem Koolhaas, Daniel Libeskind, Bernard Tschumi and Coop Himmelblau. Their projects used irregular geometry, warped volumes and unstable form as a response to and rejection of modernism, while remaining distinct from the more decorative strand of postmodernism.",
-    "tags": []
-  },
-  {
     "id": "p3-si01-getty-conservation-institute",
     "type": "institution",
     "title": "盖蒂保护研究所",
@@ -10194,15 +10248,6 @@
     ]
   },
   {
-    "id": "p3-si01-high-tech",
-    "type": "style",
-    "title": "高技派建筑",
-    "title_en": "High-Tech Architecture",
-    "summary": "高技派是英国现代主义建筑在20世纪60年代末的发展，强调以工程与新技术来彰显建筑的建造本身。其特点是外露的结构（多为钢或其他金属）、以鲜明色彩区分的管线与设备、平滑致密的玻璃外皮，以及可灵活划分的内部空间。诺曼·福斯特与理查德·罗杰斯是推动这一取向并在1970年代加以实践的关键建筑师。常被列举的作品包括1977年罗杰斯与皮亚诺设计的巴黎蓬皮杜中心、1986年罗杰斯设计的伦敦劳埃德大厦，以及1975年福斯特事务所在伊普斯威奇设计的威利斯·费伯与杜马斯大楼。",
-    "summary_en": "High Tech was a development in British Modernist architecture from the late 1960s that accentuated a building's construction through engineering and new technology. It is characterized by exposed structures usually of steel or other metals, services such as pipes, air ducts and lifts picked out in bright colours, a smooth impervious skin often of glass, and flexible internal zones. Norman Foster and Richard Rogers were the key architects who brought about these changes from the 1970s. Frequently cited works include the Centre Pompidou in Paris (1977) by Rogers and Renzo Piano, the Lloyd's building in London (1986) by Rogers, and the Willis Faber & Dumas building in Ipswich (1975) by Foster Associates.",
-    "tags": []
-  },
-  {
     "id": "p3-si01-icomos",
     "type": "institution",
     "title": "国际古迹遗址理事会",
@@ -10215,15 +10260,6 @@
       "world-heritage",
       "non-governmental-organization"
     ]
-  },
-  {
-    "id": "p3-si01-international-style",
-    "type": "style",
-    "title": "国际式",
-    "title_en": "International Style",
-    "summary": "国际式是20世纪二三十年代现代建筑的一种倾向，其名称来自1932年纽约现代艺术博物馆的“现代建筑：国际展览”以及亨利－罗素·希契柯克与菲利普·约翰逊为展览所写的同名著作。展览与著作将其原则概括为：以体量而非实体质量来表达建筑、以均衡而非预设对称来组织构图、排除附加装饰。常见的特征还包括形式的极大简化，以及玻璃、钢和混凝土的采用，并强调透明性与结构的诚实表达。1932年展出的作品包括格罗皮乌斯的德绍包豪斯校舍、勒·柯布西耶的萨伏伊别墅和密斯·凡·德·罗的巴塞罗那德国馆。",
-    "summary_en": "The International Style was a major architectural tendency of the 1920s and 1930s. Its name came from the 1932 Museum of Modern Art exhibition Modern Architecture: International Exhibition and the book of the same title by Henry-Russell Hitchcock and Philip Johnson. The exhibition and book set out three principles: the expression of volume rather than mass, balance rather than preconceived symmetry, and the expulsion of applied ornament. Common characteristics also include radical simplification of form, the use of glass, steel and concrete, transparency and the honest expression of structure. Works shown in 1932 included Gropius's Bauhaus School in Dessau, Le Corbusier's Villa Savoye and Mies van der Rohe's German Pavilion at Barcelona.",
-    "tags": []
   },
   {
     "id": "p3-si01-mies-van-der-rohe-foundation",
@@ -10252,24 +10288,6 @@
       "qatar",
       "im-pei"
     ]
-  },
-  {
-    "id": "p3-si01-neoclassical",
-    "type": "style",
-    "title": "新古典主义建筑",
-    "title_en": "Neoclassical Architecture",
-    "summary": "新古典主义建筑复兴了18世纪至19世纪初的古典建筑语言，关注古典整体体量的逻辑，而不是像希腊复兴那样拼用古典构件。其特点是尺度宏大、几何形式简洁、采用希腊尤其是多立克式或罗马细部、戏剧化地运用柱子，并偏爱素墙。对古代简洁趣味的追求是对洛可可装饰过度一种反应；该风格在美国与欧洲盛行，叶卡捷琳娜二世使圣彼得堡成为新古典建筑的集中之地，勒杜在法国的发展中扮演重要角色，风格也传播到拉丁美洲殖民地。",
-    "summary_en": "Neoclassical architecture revived Classical architecture during the 18th and early 19th centuries, concerning itself with the logic of entire Classical volumes rather than reusing Classical parts as in Greek Revival. It is characterized by grandeur of scale, simplicity of geometric forms, Greek especially Doric or Roman detail, dramatic use of columns and a preference for blank walls. The taste for antique simplicity was a reaction to the excesses of Rococo. The style thrived in the United States and Europe, Catherine II transformed St Petersburg into a collection of Neoclassical buildings, Claude-Nicolas Ledoux was a central innovator in France, and the style spread to colonial Latin America.",
-    "tags": []
-  },
-  {
-    "id": "p3-si01-rococo",
-    "type": "style",
-    "title": "洛可可建筑",
-    "title_en": "Rococo Architecture",
-    "summary": "洛可可于18世纪初兴起于巴黎，是室内设计、装饰艺术、绘画、建筑与雕塑中的一种风格，以轻盈、优雅和繁复的曲线自然形装饰见长；其名称出自法语 rocaille，即装饰人工洞窟的贝壳与卵石工艺。它被视为对路易十四凡尔赛宫厚重设计的一种反应，常用浅色调、象牙白与金色、不对称布局，并以镜子增强空间感。18世纪30年代该风格传入天主教德语地区，在法国于1750年代趋于衰落，1760年代被更为克制的新古典主义取代。",
-    "summary_en": "Rococo emerged in early-18th-century Paris as a style in interior design, decorative arts, painting, architecture and sculpture, characterized by lightness, elegance and an exuberant use of curving natural forms in ornamentation. Its name derives from French rocaille, the shell and pebble work used to decorate artificial grottoes. It reacted against the heavy designs of Louis XIV's Palace of Versailles, favouring pastel shades, ivory white and gold, asymmetry and mirrors to create a sense of open space. The style spread to Catholic German-speaking lands in the 1730s, declined in France in the 1750s and was supplanted by Neoclassicism in the 1760s.",
-    "tags": []
   },
   {
     "id": "p3-si02-aga-khan-museum",
@@ -10314,15 +10332,6 @@
     ]
   },
   {
-    "id": "p3-si02-hoysala",
-    "type": "style",
-    "title": "曷萨拉建筑",
-    "title_en": "Hoysala Architecture",
-    "summary": "曷萨拉建筑是11至14世纪今印度卡纳塔克邦曷萨拉王朝发展出的寺庙建筑风格，13世纪达到高峰，代表实例包括贝鲁尔的Chennakeshava寺、哈勒比德的Hoysaleswara寺与索曼纳塔普拉的Keshava寺。联合国教科文组织将其列为由三座最具代表性寺庙组成的系列遗产，指出该风格通过审慎选择当代与往昔的寺庙特征、塑造有别于邻近王国的身份；圣所呈星形，环绕式平台、大型雕塑廊道、多层檐带与覆盖整个建筑表面的超写实石雕构成其显著特征，萨拉传说雕像亦反复出现。New World Encyclopedia将其置于Karnata Dravida传统中：该传统7世纪由巴达米遮娄其开创，11世纪由西遮娄其发展，12世纪在曷萨拉统治下成为独立风格，寺庙中的中古卡纳达语铭文记录了王朝与建筑信息。",
-    "summary_en": "Hoysala architecture is the temple style developed under the Hoysala dynasty in present-day Karnataka between the 11th and 14th centuries, peaking in the 13th century; representative buildings include the Chennakeshava Temple at Belur, the Hoysaleswara Temple at Halebidu and the Keshava Temple at Somanathapura. UNESCO describes the three temples as a serial property and states that the Hoysala style was created by carefully selecting contemporary and past temple features to forge an identity distinct from neighbouring kingdoms. Stellate shrines, a circumambulatory platform, a large sculptural gallery, multi-tiered friezes and hyper-real sculptures covering the entire architectural surface are characteristic, along with sculptures of the Sala legend. New World Encyclopedia places the style in the Karnata Dravida tradition, begun under the Chalukyas of Badami in the 7th century, developed under the Western Chalukyas in the 11th and made independent under the Hoysalas in the 12th; medieval Kannada inscriptions record details of the temples and dynasty.",
-    "tags": []
-  },
-  {
     "id": "p3-si02-iccrom",
     "type": "institution",
     "title": "国际文化财产保护与修复研究中心",
@@ -10335,24 +10344,6 @@
       "intergovernmental-organization",
       "training"
     ]
-  },
-  {
-    "id": "p3-si02-minimalism",
-    "type": "style",
-    "title": "极简主义",
-    "title_en": "Minimalism",
-    "summary": "极简主义是20世纪60年代主要在美国兴起的艺术与建筑语汇。MoMA将其概括为以简单几何形式、摒弃再现内容为特征，依靠工业技术与理性过程，使用玻璃纤维、铝等商业材料，并常以数学系统决定作品构成。Tate指出它于50年代末出现——Frank Stella的《黑画》1959年在纽约现代艺术博物馆展出——在60至70年代由Carl Andre、Dan Flavin、Donald Judd、Sol LeWitt、Agnes Martin与Robert Morris等人推动；作品不再现外在现实，材料与形式本身即是现实，并被归纳出真实、秩序、简洁与和谐等品质。MoMA另指出，极简主义艺术家有意让作品与周围空间发生关系，使观众在移动中改变感知。这些对几何、材料、秩序与空间经验的强调后来成为建筑讨论中的常用语汇。",
-    "summary_en": "Minimalism is an artistic and architectural vocabulary that arose mainly in the United States in the 1960s. MoMA characterizes it by simple geometric forms without representational content, industrial technologies and rational processes, commercial materials such as fiberglass and aluminum, and the use of mathematical systems to determine composition. Tate traces its emergence to the late 1950s, when Frank Stella's Black Paintings were shown at MoMA in 1959, and its flourishing in the 1960s and 1970s through Carl Andre, Dan Flavin, Donald Judd, Sol LeWitt, Agnes Martin and Robert Morris; the work makes no attempt to represent an outside reality, and Tate associates it with truth, order, simplicity and harmony. A separate MoMA entry notes that Minimalist artists sought to engage the surrounding space and the viewer's shifting perception. These concerns with geometry, materials, order and spatial experience became a recurring vocabulary in architecture.",
-    "tags": []
-  },
-  {
-    "id": "p3-si02-mudejar",
-    "type": "style",
-    "title": "穆德哈尔建筑",
-    "title_en": "Mudéjar Architecture",
-    "summary": "穆德哈尔建筑是伊比利亚半岛在收复失地运动之后形成的混合建筑与装饰风格。联合国教科文组织指出，阿拉贡的穆德哈尔艺术于12世纪发展，源于当时特殊的政治、社会与文化条件；它受伊斯兰传统影响，同时反映包括哥特式在内的当代欧洲风格，延续至17世纪初，尤以砖与釉面砖在建筑中的精细而富于创造的运用为特征，钟楼尤为突出。大英百科将其年代概括为约12至17世纪，认为它是基督教与阿拉伯观念融合的早期结果，主要表现为多色釉面砖地面与墙裙、素白墙面、雕刻灰泥檐带和装饰繁复的木构顶棚；塞维利亚阿尔巴公爵宫藏有此类室内实例，16世纪蓝色手绘纹样的黄釉砖开始常见。",
-    "summary_en": "Mudéjar architecture is a hybrid building and decorative style that formed in the Iberian Peninsula after the Reconquista. UNESCO states that Mudejar art developed in Aragon in the 12th century from the specific political, social and cultural conditions of post-Reconquista Spain; influenced by Islamic tradition, it also reflected contemporary European styles, especially the Gothic, and persisted until the early 17th century. Its architecture is marked by a refined and inventive use of brick and glazed tiles, most notably in belfries. Britannica dates the style to roughly the 12th–17th centuries and describes it as an early outcome of blended Christian and Arab ideas, consisting of polychrome tiled floors and skirtings, plain white walls, carved stucco friezes and richly decorated beamed wooden ceilings; the Duke of Alba's palace in Seville provides examples, and yellow tiles with freehand blue motifs became common in the 16th century.",
-    "tags": []
   },
   {
     "id": "p3-si02-museum-of-byzantine-culture",
@@ -10395,51 +10386,6 @@
       "egypt",
       "collection"
     ]
-  },
-  {
-    "id": "p3-si02-postmodernism",
-    "type": "style",
-    "title": "后现代主义建筑",
-    "title_en": "Postmodern Architecture",
-    "summary": "后现代主义建筑兴起于20世纪60年代，源于对现代主义建筑后果的普遍不满。Jane Jacobs于1961年出版《美国大城市的死与生》，批评现代主义规划对城市连贯性的破坏；Robert Venturi于1966年出版《建筑的复杂性与矛盾性》，指出现代主义设计缺乏历史建筑所有的反讽与复杂性。1972年圣路易斯Pruitt-Igoe住宅区若干14层板楼被拆除，大英百科将其视为后现代时期的开端。同年Venturi、Denise Scott Brown与Steven Izenour出版《向拉斯维加斯学习》，以“鸭子”与“装饰棚”的区分质疑建筑表达必须从形式与功能中自然生成的现代主义假设，并主张研究美国商业景观中的广告牌、霓虹与赌场等视觉语言。后现代主义常以历史引用、装饰、反讽和对通俗文化的接纳为特征。",
-    "summary_en": "Postmodern architecture emerged in the 1960s from dissatisfaction with the consequences of Modernism. Jane Jacobs's The Death and Life of Great American Cities (1961) criticized the destruction of urban coherence by Modernist buildings, while Robert Venturi's Complexity and Contradiction in Architecture (1966) argued that Modernist design lacked the irony and complexity of historical architecture. The 1972 demolition of several 14-storey slab blocks at Pruitt-Igoe in St. Louis is described by Britannica as the beginning of the postmodernist era. In the same year Venturi, Denise Scott Brown and Steven Izenour published Learning from Las Vegas, distinguishing the 'duck', whose form communicates meaning, from the 'decorated shed', whose identity comes from applied signs, and urging architects to study the visual languages of American commercial culture. Postmodernism is often characterized by historical quotation, ornament, irony and an embrace of popular culture.",
-    "tags": []
-  },
-  {
-    "id": "p3-si02-regionalism",
-    "type": "style",
-    "title": "地域主义建筑",
-    "title_en": "Regionalist Architecture",
-    "summary": "地域主义建筑在此指批判性地域主义：一种既接受现代建筑的普遍技术、又抵抗全球化通用建筑的设计态度。术语由Alexander Tzonis与Liane Lefaivre于20世纪80年代初提出，1980年第一届威尼斯建筑双年展（策展人Paolo Portoghesi，主题“过去的在场”）使其进入建筑讨论。Kenneth Frampton在1983年文章《走向批判的地域主义——抵抗建筑学的六要点》中系统阐述这一立场，反对对历史遗产的拙劣模仿，主张把气候、地形、构造与地方光线作为抵抗现代主义抽象性和后现代主义装饰性的方式，并强调“触觉敏感性”与场所体验。Frampton列举的案例包括Alvar Aalto、Jørn Utzon、Álvaro Siza、Luis Barragán与Carlos Ruiz Villanueva的作品。",
-    "summary_en": "Regionalist architecture here refers to critical regionalism: an approach that accepts universal modern technique while resisting globally standardized architecture. The term was first coined by Alexander Tzonis and Liane Lefaivre in the early 1980s and entered architectural debate at the first Venice Architecture Biennale in 1980, curated by Paolo Portoghesi under the theme 'The Presence of the Past'. Kenneth Frampton systematized the position in his 1983 essay 'Towards a Critical Regionalism: Six Points for an Architecture of Resistance', rejecting superficial historical pastiche and treating climate, topography, tectonics and local light as forms of resistance to abstract modernism and decorative postmodernism. He also stressed tactile sensitivity and the experience of place, citing works by Alvar Aalto, Jørn Utzon, Álvaro Siza, Luis Barragán and Carlos Ruiz Villanueva.",
-    "tags": []
-  },
-  {
-    "id": "p3-si02-seljuk",
-    "type": "style",
-    "title": "塞尔柱建筑",
-    "title_en": "Seljuk Architecture",
-    "summary": "塞尔柱建筑指11至13世纪塞尔柱王朝及其分支在伊朗、中亚、叙利亚与安纳托利亚建造的建筑。大英百科指出，约1130年完成的伊斯法罕大清真寺以围绕庭院的四个伊万（eyvan）和礼拜伊万后的大穹顶成为早期塞尔柱宗教建筑的重要范例；四伊万布局也见于宫殿、商队旅馆与宗教学校。伊朗地区的建造以烤砖拱券为主导，发展出穆卡纳斯（muqarnas）与双层穹顶，并有高耸的圆柱形宣礼塔；灰泥与砖为主要装饰媒介，12世纪后半叶起彩色釉砖被用于强调装饰轮廓。在安纳托利亚，科尼亚、开塞利、锡瓦斯等地把砖构体系转译为石构，宗教学校出现把中央庭院改为穹顶空间而保留伊万的做法，立面常以高门廊与双宣礼塔构图，并盛行石雕装饰。",
-    "summary_en": "Seljuk architecture comprises buildings erected by the Seljuk dynasties and their branches in Iran, Central Asia, Syria and Anatolia between the 11th and 13th centuries. Britannica describes the Great Mosque of Isfahan, probably completed around 1130, as a highly influential early Seljuq religious building with four vaulted eyvans opening onto a courtyard and a great cupola behind the qibla eyvan; the four-eyvan scheme also appeared in palaces, caravansaries and madrasas. Building in Iran centred on baked-brick vaulting, the developed muqarnas squinch and the double dome, with tall cylindrical minarets; stucco and brick predominated as decorative media, and coloured tiles began to mark decorative contours from the later 12th century. In Anatolia, at Konya, Kayseri and Sivas, brick systems were translated into stone, madrasas turned their central courts into domed spaces while retaining the eyvan, facades used a high portal often framed by two minarets, and stone sculpture became a principal decoration.",
-    "tags": []
-  },
-  {
-    "id": "p3-si02-timurid",
-    "type": "style",
-    "title": "帖木儿建筑",
-    "title_en": "Timurid Architecture",
-    "summary": "帖木儿建筑是14至15世纪帖木儿帝国在伊朗与中亚推动的建筑阶段。联合国教科文组织指出，撒马尔罕始建于公元前7世纪的阿弗拉西阿卜，其最重要的发展发生在14至15世纪的帖木儿时期，主要建筑包括列吉斯坦清真寺与神学院、比比·哈内姆清真寺、沙赫—津达陵墓群、古尔·埃米尔陵墓群和兀鲁伯天文台；该城于2001年列入世界遗产名录，符合标准(i)(ii)(iv)。大英百科记载，古尔·埃米尔陵墓位于撒马尔罕，1404年完成，原为帖木儿之孙穆罕默德·沙阿而建，帖木儿1405年去世后亦葬于此；现存礼拜堂冠以带肋的蓝釉砖穹顶，内部墙面饰有绿松石色阿拉伯蔓草纹与金色铭文。",
-    "summary_en": "Timurid architecture is the building phase patronized by the Timurid Empire in Iran and Central Asia in the 14th and 15th centuries. UNESCO states that Samarkand was founded in the 7th century BCE as ancient Afrasiab and had its most significant development in the Timurid period, when its major monuments—the Registan mosque and madrasas, Bibi-Khanum Mosque, Shakhi-Zinda compound, Gur-Emir ensemble and Ulugh-Beg's Observatory—were created; the city was inscribed on the World Heritage List in 2001 under criteria (i), (ii) and (iv). Britannica records that the Gur-e Amir mausoleum in Samarkand was completed in 1404, originally intended for Timur's grandson Muhammad Shah, and that Timur was interred there after his death in 1405. Its chapel is crowned by a ribbed blue-tiled dome and its interior walls carry turquoise arabesques and gold inscriptions.",
-    "tags": []
-  },
-  {
-    "id": "p3-si02-vijayanagara",
-    "type": "style",
-    "title": "毗奢耶那伽罗建筑",
-    "title_en": "Vijayanagara Architecture",
-    "summary": "毗奢耶那伽罗建筑是14至16世纪毗奢耶那伽罗帝国在其都城汉皮及周边发展的建筑风格。联合国教科文组织指出，达罗毗荼建筑在该帝国统治下兴盛，其成熟形态以宏大的尺度、围合的院落和入口上方由装饰柱包裹的高塔为特征；Vitthala寺是遗址中最精美的建筑，设有婚礼厅与节庆厅、三座入口门楼、花岗岩车形迦楼罗神龛、阶梯水池与宽阔的战车街道。多数建筑使用当地花岗岩、烧砖与石灰砂浆；王后浴场和大象厩等世俗建筑采用印度—伊斯兰建筑元素。1565年塔利科塔战役导致城市遭到大规模破坏。大英百科指出，汉皮遗址分圣区、王室区与居住区三部分，15世纪的Vitthala寺以56根乐柱和石车闻名，莲花宫则采用尖拱与穹顶。",
-    "summary_en": "Vijayanagara architecture developed at the imperial capital of Hampi and its surroundings in the 14th–16th centuries. UNESCO states that Dravidian architecture flourished under the Vijayanagara Empire and attained a form characterized by massive dimensions, cloistered enclosures and lofty entrance towers encased in decorated pillars. The Vitthala temple is the most ornate structure on the site, with kalyana and utsava mandapas, three entrance gopurams, a granite ratha-shaped Garuda shrine, a stepped tank and wide chariot streets lined with pillared mandapas. Most buildings use local granite, burnt bricks and lime mortar, while secular buildings such as the Queen's Bath and the Elephant Stables adopt Indo-Islamic elements. The Battle of Talikota in 1565 caused massive destruction. Britannica notes that the remains fall into a sacred centre, a royal area and a settlement zone, that the 15th-century Vittala Temple has 56 musical pillars and a stone chariot, and that the Lotus Mahal uses cusped arches and vaults.",
-    "tags": []
   },
   {
     "id": "p3-si02-world-monuments-fund",
@@ -11055,6 +11001,15 @@
     ]
   },
   {
+    "id": "postmodernism",
+    "type": "style",
+    "title": "后现代主义建筑",
+    "title_en": "Postmodern Architecture",
+    "summary": "后现代主义建筑兴起于20世纪60年代，源于对现代主义建筑后果的普遍不满。Jane Jacobs于1961年出版《美国大城市的死与生》，批评现代主义规划对城市连贯性的破坏；Robert Venturi于1966年出版《建筑的复杂性与矛盾性》，指出现代主义设计缺乏历史建筑所有的反讽与复杂性。1972年圣路易斯Pruitt-Igoe住宅区若干14层板楼被拆除，大英百科将其视为后现代时期的开端。同年Venturi、Denise Scott Brown与Steven Izenour出版《向拉斯维加斯学习》，以“鸭子”与“装饰棚”的区分质疑建筑表达必须从形式与功能中自然生成的现代主义假设，并主张研究美国商业景观中的广告牌、霓虹与赌场等视觉语言。后现代主义常以历史引用、装饰、反讽和对通俗文化的接纳为特征。",
+    "summary_en": "Postmodern architecture emerged in the 1960s from dissatisfaction with the consequences of Modernism. Jane Jacobs's The Death and Life of Great American Cities (1961) criticized the destruction of urban coherence by Modernist buildings, while Robert Venturi's Complexity and Contradiction in Architecture (1966) argued that Modernist design lacked the irony and complexity of historical architecture. The 1972 demolition of several 14-storey slab blocks at Pruitt-Igoe in St. Louis is described by Britannica as the beginning of the postmodernist era. In the same year Venturi, Denise Scott Brown and Steven Izenour published Learning from Las Vegas, distinguishing the 'duck', whose form communicates meaning, from the 'decorated shed', whose identity comes from applied signs, and urging architects to study the visual languages of American commercial culture. Postmodernism is often characterized by historical quotation, ornament, irony and an embrace of popular culture.",
+    "tags": []
+  },
+  {
     "id": "potala-palace",
     "type": "building",
     "title": "布达拉宫",
@@ -11444,6 +11399,15 @@
     "tags": []
   },
   {
+    "id": "regionalism",
+    "type": "style",
+    "title": "地域主义建筑",
+    "title_en": "Regionalist Architecture",
+    "summary": "地域主义建筑在此指批判性地域主义：一种既接受现代建筑的普遍技术、又抵抗全球化通用建筑的设计态度。术语由Alexander Tzonis与Liane Lefaivre于20世纪80年代初提出，1980年第一届威尼斯建筑双年展（策展人Paolo Portoghesi，主题“过去的在场”）使其进入建筑讨论。Kenneth Frampton在1983年文章《走向批判的地域主义——抵抗建筑学的六要点》中系统阐述这一立场，反对对历史遗产的拙劣模仿，主张把气候、地形、构造与地方光线作为抵抗现代主义抽象性和后现代主义装饰性的方式，并强调“触觉敏感性”与场所体验。Frampton列举的案例包括Alvar Aalto、Jørn Utzon、Álvaro Siza、Luis Barragán与Carlos Ruiz Villanueva的作品。",
+    "summary_en": "Regionalist architecture here refers to critical regionalism: an approach that accepts universal modern technique while resisting globally standardized architecture. The term was first coined by Alexander Tzonis and Liane Lefaivre in the early 1980s and entered architectural debate at the first Venice Architecture Biennale in 1980, curated by Paolo Portoghesi under the theme 'The Presence of the Past'. Kenneth Frampton systematized the position in his 1983 essay 'Towards a Critical Regionalism: Six Points for an Architecture of Resistance', rejecting superficial historical pastiche and treating climate, topography, tectonics and local light as forms of resistance to abstract modernism and decorative postmodernism. He also stressed tactile sensitivity and the experience of place, citing works by Alvar Aalto, Jørn Utzon, Álvaro Siza, Luis Barragán and Carlos Ruiz Villanueva.",
+    "tags": []
+  },
+  {
     "id": "reichenau-island",
     "type": "building",
     "title": "赖谢瑙岛",
@@ -11766,6 +11730,15 @@
       "memorial",
       "medieval"
     ]
+  },
+  {
+    "id": "rococo",
+    "type": "style",
+    "title": "洛可可建筑",
+    "title_en": "Rococo Architecture",
+    "summary": "洛可可于18世纪初兴起于巴黎，是室内设计、装饰艺术、绘画、建筑与雕塑中的一种风格，以轻盈、优雅和繁复的曲线自然形装饰见长；其名称出自法语 rocaille，即装饰人工洞窟的贝壳与卵石工艺。它被视为对路易十四凡尔赛宫厚重设计的一种反应，常用浅色调、象牙白与金色、不对称布局，并以镜子增强空间感。18世纪30年代该风格传入天主教德语地区，在法国于1750年代趋于衰落，1760年代被更为克制的新古典主义取代。",
+    "summary_en": "Rococo emerged in early-18th-century Paris as a style in interior design, decorative arts, painting, architecture and sculpture, characterized by lightness, elegance and an exuberant use of curving natural forms in ornamentation. Its name derives from French rocaille, the shell and pebble work used to decorate artificial grottoes. It reacted against the heavy designs of Louis XIV's Palace of Versailles, favouring pastel shades, ivory white and gold, asymmetry and mirrors to create a sense of open space. The style spread to Catholic German-speaking lands in the 1730s, declined in France in the 1750s and was supplanted by Neoclassicism in the 1760s.",
+    "tags": []
   },
   {
     "id": "rohtas-fort",
@@ -12419,6 +12392,15 @@
       "sinan",
       "four-minarets"
     ]
+  },
+  {
+    "id": "seljuk",
+    "type": "style",
+    "title": "塞尔柱建筑",
+    "title_en": "Seljuk Architecture",
+    "summary": "塞尔柱建筑指11至13世纪塞尔柱王朝及其分支在伊朗、中亚、叙利亚与安纳托利亚建造的建筑。大英百科指出，约1130年完成的伊斯法罕大清真寺以围绕庭院的四个伊万（eyvan）和礼拜伊万后的大穹顶成为早期塞尔柱宗教建筑的重要范例；四伊万布局也见于宫殿、商队旅馆与宗教学校。伊朗地区的建造以烤砖拱券为主导，发展出穆卡纳斯（muqarnas）与双层穹顶，并有高耸的圆柱形宣礼塔；灰泥与砖为主要装饰媒介，12世纪后半叶起彩色釉砖被用于强调装饰轮廓。在安纳托利亚，科尼亚、开塞利、锡瓦斯等地把砖构体系转译为石构，宗教学校出现把中央庭院改为穹顶空间而保留伊万的做法，立面常以高门廊与双宣礼塔构图，并盛行石雕装饰。",
+    "summary_en": "Seljuk architecture comprises buildings erected by the Seljuk dynasties and their branches in Iran, Central Asia, Syria and Anatolia between the 11th and 13th centuries. Britannica describes the Great Mosque of Isfahan, probably completed around 1130, as a highly influential early Seljuq religious building with four vaulted eyvans opening onto a courtyard and a great cupola behind the qibla eyvan; the four-eyvan scheme also appeared in palaces, caravansaries and madrasas. Building in Iran centred on baked-brick vaulting, the developed muqarnas squinch and the double dome, with tall cylindrical minarets; stucco and brick predominated as decorative media, and coloured tiles began to mark decorative contours from the later 12th century. In Anatolia, at Konya, Kayseri and Sivas, brick systems were translated into stone, madrasas turned their central courts into domed spaces while retaining the eyvan, facades used a high portal often framed by two minarets, and stone sculpture became a principal decoration.",
+    "tags": []
   },
   {
     "id": "semmering-railway",
@@ -13835,6 +13817,15 @@
     ]
   },
   {
+    "id": "timurid",
+    "type": "style",
+    "title": "帖木儿建筑",
+    "title_en": "Timurid Architecture",
+    "summary": "帖木儿建筑是14至15世纪帖木儿帝国在伊朗与中亚推动的建筑阶段。联合国教科文组织指出，撒马尔罕始建于公元前7世纪的阿弗拉西阿卜，其最重要的发展发生在14至15世纪的帖木儿时期，主要建筑包括列吉斯坦清真寺与神学院、比比·哈内姆清真寺、沙赫—津达陵墓群、古尔·埃米尔陵墓群和兀鲁伯天文台；该城于2001年列入世界遗产名录，符合标准(i)(ii)(iv)。大英百科记载，古尔·埃米尔陵墓位于撒马尔罕，1404年完成，原为帖木儿之孙穆罕默德·沙阿而建，帖木儿1405年去世后亦葬于此；现存礼拜堂冠以带肋的蓝釉砖穹顶，内部墙面饰有绿松石色阿拉伯蔓草纹与金色铭文。",
+    "summary_en": "Timurid architecture is the building phase patronized by the Timurid Empire in Iran and Central Asia in the 14th and 15th centuries. UNESCO states that Samarkand was founded in the 7th century BCE as ancient Afrasiab and had its most significant development in the Timurid period, when its major monuments—the Registan mosque and madrasas, Bibi-Khanum Mosque, Shakhi-Zinda compound, Gur-Emir ensemble and Ulugh-Beg's Observatory—were created; the city was inscribed on the World Heritage List in 2001 under criteria (i), (ii) and (iv). Britannica records that the Gur-e Amir mausoleum in Samarkand was completed in 1404, originally intended for Timur's grandson Muhammad Shah, and that Timur was interred there after his death in 1405. Its chapel is crowned by a ribbed blue-tiled dome and its interior walls carry turquoise arabesques and gold inscriptions.",
+    "tags": []
+  },
+  {
     "id": "tipasa",
     "type": "building",
     "title": "蒂帕萨",
@@ -14521,6 +14512,15 @@
       "urban-public",
       "classical"
     ]
+  },
+  {
+    "id": "vijayanagara",
+    "type": "style",
+    "title": "毗奢耶那伽罗建筑",
+    "title_en": "Vijayanagara Architecture",
+    "summary": "毗奢耶那伽罗建筑是14至16世纪毗奢耶那伽罗帝国在其都城汉皮及周边发展的建筑风格。联合国教科文组织指出，达罗毗荼建筑在该帝国统治下兴盛，其成熟形态以宏大的尺度、围合的院落和入口上方由装饰柱包裹的高塔为特征；Vitthala寺是遗址中最精美的建筑，设有婚礼厅与节庆厅、三座入口门楼、花岗岩车形迦楼罗神龛、阶梯水池与宽阔的战车街道。多数建筑使用当地花岗岩、烧砖与石灰砂浆；王后浴场和大象厩等世俗建筑采用印度—伊斯兰建筑元素。1565年塔利科塔战役导致城市遭到大规模破坏。大英百科指出，汉皮遗址分圣区、王室区与居住区三部分，15世纪的Vitthala寺以56根乐柱和石车闻名，莲花宫则采用尖拱与穹顶。",
+    "summary_en": "Vijayanagara architecture developed at the imperial capital of Hampi and its surroundings in the 14th–16th centuries. UNESCO states that Dravidian architecture flourished under the Vijayanagara Empire and attained a form characterized by massive dimensions, cloistered enclosures and lofty entrance towers encased in decorated pillars. The Vitthala temple is the most ornate structure on the site, with kalyana and utsava mandapas, three entrance gopurams, a granite ratha-shaped Garuda shrine, a stepped tank and wide chariot streets lined with pillared mandapas. Most buildings use local granite, burnt bricks and lime mortar, while secular buildings such as the Queen's Bath and the Elephant Stables adopt Indo-Islamic elements. The Battle of Talikota in 1565 caused massive destruction. Britannica notes that the remains fall into a sacred centre, a royal area and a settlement zone, that the 15th-century Vittala Temple has 56 musical pillars and a stone chariot, and that the Lotus Mahal uses cusped arches and vaults.",
+    "tags": []
   },
   {
     "id": "villa-d-este",
