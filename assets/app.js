@@ -67,6 +67,17 @@ const searchSectionDomains = {
   'article-life': 'life.zgjz.org'
 };
 const searchEntityTypes = new Set(['building', 'architect', 'place', 'style', 'institution']);
+const searchTypeLabels = {
+  building: '建筑',
+  architect: '建筑师',
+  place: '地点',
+  style: '风格',
+  institution: '机构',
+  concept: '概念',
+  'article-history': '建筑史文章',
+  'article-learning': '学建筑文章',
+  'article-life': '生活营造文章'
+};
 
 function searchEntryUrl(entry) {
   if (searchSectionDomains[entry.type]) {
@@ -76,7 +87,7 @@ function searchEntryUrl(entry) {
     return `https://atlas.zgjz.org/item/${encodeURIComponent(entry.id)}.html`;
   }
   if (entry.type === 'concept') {
-    return 'https://learn.zgjz.org/tools.html';
+    return `https://learn.zgjz.org/tools.html#concept-${encodeURIComponent(entry.id)}`;
   }
   return '#';
 }
@@ -103,12 +114,13 @@ function renderGlobalSearch() {
   });
   if (globalCount) globalCount.textContent = `${matched.length} 条结果`;
   if (!globalResults) return;
-  globalResults.innerHTML = matched.slice(0, 80).map((entry) => `<li><a href="${searchEntryUrl(entry)}"><span>${escapeHtml(entry.title || entry.title_en || entry.id)}</span>${entry.title_en && entry.title_en !== entry.title ? `<small>${escapeHtml(entry.title_en)}</small>` : ''}<em>${escapeHtml(entry.type)}</em></a></li>`).join('') || '<li class="empty-result">没有匹配内容</li>';
+  globalResults.innerHTML = matched.slice(0, 80).map((entry) => `<li><a href="${searchEntryUrl(entry)}"><span>${escapeHtml(entry.title || entry.title_en || entry.id)}</span>${entry.title_en && entry.title_en !== entry.title ? `<small>${escapeHtml(entry.title_en)}</small>` : ''}<em>${escapeHtml(searchTypeLabels[entry.type] || entry.type)}</em></a></li>`).join('') || '<li class="empty-result">没有匹配内容</li>';
 }
 
 if (globalInput) {
-  const appScript = document.currentScript || document.querySelector('script[src$="app.js"]');
-  const assetBase = appScript?.getAttribute('src')?.replace(/app\.js$/, '') || 'assets/';
+  const appScript = document.currentScript || document.querySelector('script[src*="app.js"]');
+  const appScriptSrc = appScript?.getAttribute('src') || 'assets/app.js';
+  const assetBase = appScriptSrc.replace(/app\.js(?:\?[^#]*)?(?:#.*)?$/, '') || 'assets/';
   fetch(`${assetBase}search.json`)
     .then((response) => response.json())
     .then((data) => {
