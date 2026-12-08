@@ -216,6 +216,7 @@ main{max-width:1400px;margin:auto;padding:0 32px 120px}
 .article-figure img{display:block;width:100%;height:auto}
 .article-figure figcaption{margin-top:10px;color:var(--muted);font-size:12px;line-height:1.65}
 .article-figure figcaption .credit{display:block;margin-top:4px;font-size:10px;letter-spacing:.02em;color:var(--faint)}
+.article-figure figcaption .rights-note{display:block;margin-top:3px;font-size:10px;line-height:1.5;color:var(--faint);opacity:.86}
 .figure-missing{padding:14px 16px;border:1px dashed var(--line);border-radius:12px;color:var(--muted);font-size:13px}
 .language-block{margin-top:44px;padding-top:28px;border-top:1px solid var(--line)}
 .language-block h2{font:600 31px/1.2 var(--serif)}
